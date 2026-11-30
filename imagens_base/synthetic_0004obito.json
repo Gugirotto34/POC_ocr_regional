@@ -1,0 +1,742 @@
+{
+  "document_id": "synthetic_0004",
+  "template_id": "certidao_obito",
+  "source_template": "certidao_obito",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Alice Lopes Ferreira",
+      "bbox": [
+        1020,
+        682,
+        1430,
+        726
+      ],
+      "semantic": {
+        "key": "deceased.name",
+        "value": "Alice Lopes Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "150.868.944-09",
+      "bbox": [
+        209,
+        775,
+        2243,
+        835
+      ],
+      "semantic": {
+        "key": "deceased.cpf",
+        "value": "15086894409",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "899225.01.55.2006.4.00078.044.0048780-15",
+      "bbox": [
+        735,
+        915,
+        1715,
+        964
+      ],
+      "semantic": {
+        "key": "death_registration.matricula",
+        "value": "89922501552006400078044004878015",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_obito_extenso",
+      "label": "Data do falecimento (por extenso)",
+      "value": "04 de junho de 2006",
+      "bbox": [
+        209,
+        1022,
+        1417,
+        1073
+      ],
+      "date": "2006-06-04",
+      "semantic": {
+        "key": "death.date",
+        "value": "2006-06-04",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_obito",
+      "label": "Dia",
+      "value": "04",
+      "bbox": [
+        1301,
+        1022,
+        1417,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2006-06-04",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_obito",
+      "label": "Mês",
+      "value": "06",
+      "bbox": [
+        1478,
+        1022,
+        1653,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2006-06-04",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_obito",
+      "label": "Ano",
+      "value": "2006",
+      "bbox": [
+        1715,
+        1022,
+        1860,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2006-06-04",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_obito",
+      "label": "Horário do falecimento",
+      "value": "23:15",
+      "bbox": [
+        1922,
+        1022,
+        2243,
+        1073
+      ],
+      "semantic": {
+        "key": "death.time",
+        "value": "23:15",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_falecimento",
+      "label": "Local de falecimento",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        1113,
+        1417,
+        1163
+      ]
+    },
+    {
+      "field_id": "municipio_falecimento",
+      "label": "Município de falecimento",
+      "value": "Goiânia",
+      "bbox": [
+        1478,
+        1113,
+        2008,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_falecimento",
+      "label": "UF",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1113,
+        2243,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        209,
+        1203,
+        649,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "estado_civil",
+      "label": "Estado civil",
+      "value": "CASADO(A)",
+      "bbox": [
+        701,
+        1203,
+        1122,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.marital_status",
+        "value": "CASADO(A)",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_ultimo_conjuge",
+      "label": "Nome do último cônjuge ou convivente",
+      "value": "",
+      "bbox": [
+        1183,
+        1203,
+        2243,
+        1254
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "idade",
+      "label": "Idade",
+      "value": "68",
+      "bbox": [
+        209,
+        1300,
+        384,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.age",
+        "value": 68,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia (nascimento)",
+      "value": "25",
+      "bbox": [
+        445,
+        1300,
+        561,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1938-05-25",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês (nascimento)",
+      "value": "05",
+      "bbox": [
+        622,
+        1300,
+        738,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1938-05-25",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano (nascimento)",
+      "value": "1938",
+      "bbox": [
+        799,
+        1300,
+        944,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1938-05-25",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Goiânia",
+      "bbox": [
+        1006,
+        1300,
+        2008,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1300,
+        2243,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitores",
+      "label": "Nome do(a)s Genitor(es)",
+      "value": "Tatiane Moreira Lopes; Eduardo Freitas Ferreira",
+      "bbox": [
+        209,
+        1390,
+        2243,
+        1440
+      ],
+      "semantic": {
+        "key": "deceased.parents_names",
+        "value": "Tatiane Moreira Lopes; Eduardo Freitas Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "medico_testemunhas",
+      "label": "Nome do médico ou das testemunhas",
+      "value": "Camila Silva Costa",
+      "bbox": [
+        209,
+        1571,
+        1506,
+        1621
+      ]
+    },
+    {
+      "field_id": "crm_uf",
+      "label": "Número do documento (CRM/UF)",
+      "value": "309818",
+      "bbox": [
+        1567,
+        1571,
+        2243,
+        1621
+      ],
+      "semantic": {
+        "key": "certifier.registration",
+        "value": "309818",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_sepultamento",
+      "label": "Local de sepultamento / Cremação",
+      "value": "Cemitério Municipal de Goiânia",
+      "bbox": [
+        209,
+        1661,
+        1033,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.place",
+        "value": "Cemitério Municipal de Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_sepultamento",
+      "label": "Município (sepultamento)",
+      "value": "Goiânia",
+      "bbox": [
+        1094,
+        1661,
+        2008,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_sepultamento",
+      "label": "UF (sepultamento)",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1661,
+        2243,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro do óbito, por extenso",
+      "value": "16 de junho de 2006",
+      "bbox": [
+        209,
+        1751,
+        1535,
+        1802
+      ],
+      "date": "2006-06-16",
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2006-06-16",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_registro",
+      "label": "Dia",
+      "value": "16",
+      "bbox": [
+        1597,
+        1772,
+        1713,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2006-06-16",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_registro",
+      "label": "Mês",
+      "value": "06",
+      "bbox": [
+        1774,
+        1772,
+        2008,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2006-06-16",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_registro",
+      "label": "Ano",
+      "value": "2006",
+      "bbox": [
+        2069,
+        1772,
+        2243,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2006-06-16",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "nome_declarante",
+      "label": "Nome do Declarante",
+      "value": "Heitor Oliveira Araújo",
+      "bbox": [
+        209,
+        1842,
+        851,
+        1943
+      ],
+      "semantic": {
+        "key": "death_registration.declarant_name",
+        "value": "Heitor Oliveira Araújo",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "existencia_bens",
+      "label": "Existência de bens",
+      "value": "NÃO",
+      "bbox": [
+        902,
+        1842,
+        1224,
+        1943
+      ]
+    },
+    {
+      "field_id": "existencia_filhos",
+      "label": "Existência de filhos",
+      "value": "Eduardo Oliveira Ferreira, 22 anos; Bruna Gomes Ferreira, 20 anos",
+      "bbox": [
+        1286,
+        1842,
+        2243,
+        1943
+      ],
+      "semantic": {
+        "key": "deceased.children_summary",
+        "value": "Eduardo Oliveira Ferreira, 22 anos; Bruna Gomes Ferreira, 20 anos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "",
+      "bbox": [
+        209,
+        2012,
+        2243,
+        2063
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2103,
+        2243,
+        2153
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "031109",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "031109",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Rodrigo Carvalho Campos",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Rodrigo Carvalho Campos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Goiânia - GO",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Avenida Goiás, nº 42, Setor Central, CEP 74003-010, Goiânia - GO",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Avenida Goiás, nº 42, Setor Central, CEP 74003-010, Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Goiânia - GO, dezesseis de junho de dois mil e seis",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Goiânia - GO, dezesseis de junho de dois mil e seis",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Tatiane Martins Batista",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Tatiane Martins Batista",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": false
+  },
+  "semantic_version": "2",
+  "semantic_seed": 5073998521587345028,
+  "semantic_context": "declaracao_obito",
+  "semantic_record": {
+    "burial.municipality": "Goiânia",
+    "burial.place": "Cemitério Municipal de Goiânia",
+    "burial.uf": "GO",
+    "certificate.clerk_name": "Tatiane Martins Batista",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "2006-06-16",
+    "certificate.issue_summary": "Goiânia - GO, dezesseis de junho de dois mil e seis",
+    "certifier.name": "Jéssica Ribeiro Moreira",
+    "certifier.registration": "309818",
+    "certifier.role": "1",
+    "death.autopsy": "2",
+    "death.date": "2006-06-04",
+    "death.medical_assistance": "1",
+    "death.place.category": "1",
+    "death.place.establishment.name": "Hospital Geral",
+    "death.place.ibge": "5208707",
+    "death.place.municipality": "Goiânia",
+    "death.place.uf": "GO",
+    "death.time": "23:15",
+    "death.type": "2",
+    "death_registration.date": "2006-06-16",
+    "death_registration.declarant_name": "Heitor Oliveira Araújo",
+    "death_registration.matricula": "89922501552006400078044004878015",
+    "death_registration.number": "195781",
+    "death_registration.office.municipality": "Goiânia",
+    "death_registration.office.name": "Serventia de Registro Civil do Distrito Sede",
+    "death_registration.office.uf": "GO",
+    "death_registration.place.summary": "Goiânia - GO",
+    "deceased.age": 68,
+    "deceased.birth_date": "1938-05-25",
+    "deceased.children_summary": "Eduardo Oliveira Ferreira, 22 anos; Bruna Gomes Ferreira, 20 anos",
+    "deceased.cpf": "15086894409",
+    "deceased.father_name": "Eduardo Freitas Ferreira",
+    "deceased.marital_status": "CASADO(A)",
+    "deceased.mother_name": "Tatiane Moreira Lopes",
+    "deceased.name": "Alice Lopes Ferreira",
+    "deceased.naturalidade": "Goiânia - GO",
+    "deceased.naturalidade.municipality": "Goiânia",
+    "deceased.naturalidade.uf": "GO",
+    "deceased.occupation": "Técnico em informática",
+    "deceased.occupation_cbo": null,
+    "deceased.parents_names": "Tatiane Moreira Lopes; Eduardo Freitas Ferreira",
+    "deceased.residence.cep": "01001000",
+    "deceased.residence.ibge": "3550308",
+    "deceased.residence.municipality": "São Paulo",
+    "deceased.residence.neighborhood": "Sé",
+    "deceased.residence.number": "1847",
+    "deceased.residence.street": "Praça da Sé",
+    "deceased.residence.uf": "SP",
+    "deceased.sex": "F",
+    "deceased.spouse_name": "Lucas Correia Ribeiro",
+    "office.address": "Avenida Goiás, nº 42, Setor Central, CEP 74003-010, Goiânia - GO",
+    "office.city_uf": "Goiânia - GO",
+    "office.cns": "031109",
+    "office.official_name": "Rodrigo Carvalho Campos"
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 1310058351,
+    "index": 4,
+    "mapping_sha256": "644a98637f1cf7a86103e3bf729000e9c621f95df6d28b2b216781f504039f33",
+    "template_sha256": "7ef2ee05213e54452313facde4f8e05c0c7e9b59020f9eb3bbf7e208cec0ef69"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 1310058351
+}

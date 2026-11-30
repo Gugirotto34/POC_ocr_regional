@@ -1,0 +1,680 @@
+{
+  "document_id": "synthetic_0004",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Beatriz Cardoso Fernandes",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Beatriz Cardoso Fernandes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "670.389.160-50",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "67038916050",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "241360.01.55.1982.1.00136.248.0080308-40",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "24136001551982100136248008030840",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "07 de novembro de 1981",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "1981-11-07",
+      "semantic": {
+        "key": "birth.date",
+        "value": "1981-11-07",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "07",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1981-11-07",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "11",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1981-11-07",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "1981",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1981-11-07",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "13:56",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "13:56",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Recife",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "Recife",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "PE",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "PE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "Recife",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "Recife",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "PE",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "PE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Henrique Freitas Fernandes",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Henrique Freitas Fernandes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Florianópolis",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Florianópolis",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "SC",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "SC",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Sofia Correia Freitas e Leonardo Freitas Fernandes",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Sofia Correia Freitas e Leonardo Freitas Fernandes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "Rafael Ribeiro Cardoso",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.name",
+        "value": "Rafael Ribeiro Cardoso",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "Porto Alegre",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.municipality",
+        "value": "Porto Alegre",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "Clara Freitas Ribeiro e Paulo Fernandes Cardoso",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "semantic": {
+        "key": "parent2.grandparents_names",
+        "value": "Clara Freitas Ribeiro e Paulo Fernandes Cardoso",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "30 de janeiro de 1982",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "1982-01-30",
+      "semantic": {
+        "key": "registration.date",
+        "value": "1982-01-30",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-76810728-0",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "76810728",
+        "check_digit": "0",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00768107280",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "414997",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "414997",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Valentina Pinto Ferreira",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Valentina Pinto Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Florianópolis - SC",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Florianópolis - SC",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Rua Felipe Schmidt, nº 578, Centro, CEP 88010-001, Florianópolis - SC",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Rua Felipe Schmidt, nº 578, Centro, CEP 88010-001, Florianópolis - SC",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Florianópolis - SC, quinze de fevereiro de mil novecentos e oitenta e dois",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Florianópolis - SC, quinze de fevereiro de mil novecentos e oitenta e dois",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Guilherme Cardoso Fernandes",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Guilherme Cardoso Fernandes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": 2.1059,
+    "contrast": 1.1131,
+    "tint_bgr": [
+      0.9754,
+      0.998,
+      1.0131
+    ],
+    "gradient_strength": 0.1457,
+    "shadow_strength": 0.1595,
+    "noise_sigma": 3.676,
+    "blur_sigma": 0.5498,
+    "jpeg_quality": 81,
+    "rotation_degrees": 0.4278
+  },
+  "semantic_version": "2",
+  "semantic_seed": 4042078029778086279,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Ignorado",
+    "birth.date": "1981-11-07",
+    "birth.delivery_type": "Cesáreo",
+    "birth.establishment.cnes": "9362972",
+    "birth.establishment.name": "Maternidade Municipal",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "50030000",
+    "birth.place.ibge": "2611606",
+    "birth.place.municipality": "Recife",
+    "birth.place.neighborhood": "Santo Antônio",
+    "birth.place.number": "270",
+    "birth.place.street": "Rua do Imperador",
+    "birth.place.summary": "Maternidade Municipal, Recife - PE",
+    "birth.place.uf": "PE",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "13:56",
+    "birth.twins": false,
+    "certificate.clerk_name": "Guilherme Cardoso Fernandes",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "1982-02-15",
+    "certificate.issue_summary": "Florianópolis - SC, quinze de fevereiro de mil novecentos e oitenta e dois",
+    "father.age": 47,
+    "father.birth_date": "1934-09-09",
+    "father.name": "Henrique Freitas Fernandes",
+    "filling.date": "1981-11-08",
+    "filling.responsible.document_number": "753735",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "Carlos Silva Ramos",
+    "filling.responsible.role": "Médico",
+    "mother.age": 28,
+    "mother.birth_date": "1952-11-12",
+    "mother.cns": "829836041555993",
+    "mother.cpf": "27790490737",
+    "mother.marital_status": "Solteira(o)",
+    "mother.name": "Rafael Ribeiro Cardoso",
+    "mother.naturalidade": "Florianópolis",
+    "mother.obstetric.cesareans": 3,
+    "mother.obstetric.fetal_losses": 3,
+    "mother.obstetric.live_births": 4,
+    "mother.obstetric.previous_pregnancies": 7,
+    "mother.obstetric.vaginal_births": 1,
+    "mother.occupation": "Estudante",
+    "mother.occupation_cbo": null,
+    "mother.race": "Parda",
+    "mother.residence.cep": "88010001",
+    "mother.residence.complement": "Sala 4",
+    "mother.residence.ibge": "4205407",
+    "mother.residence.municipality": "Florianópolis",
+    "mother.residence.neighborhood": "Centro",
+    "mother.residence.number": "16",
+    "mother.residence.street": "Rua Felipe Schmidt",
+    "mother.residence.uf": "SC",
+    "mother.schooling": "Superior completo",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 9,
+    "newborn.apgar_5min": 9,
+    "newborn.cpf": "67038916050",
+    "newborn.head_circumference_cm": 34,
+    "newborn.length_tenths_cm": 490,
+    "newborn.name": "Beatriz Cardoso Fernandes",
+    "newborn.naturalidade": "Recife",
+    "newborn.naturalidade.uf": "PE",
+    "newborn.race": "Parda",
+    "newborn.sex": "F",
+    "newborn.weight_g": 3711,
+    "office.address": "Rua Felipe Schmidt, nº 578, Centro, CEP 88010-001, Florianópolis - SC",
+    "office.city_uf": "Florianópolis - SC",
+    "office.cns": "414997",
+    "office.official_name": "Valentina Pinto Ferreira",
+    "parent1.grandparents_names": "Sofia Correia Freitas e Leonardo Freitas Fernandes",
+    "parent1.name": "Henrique Freitas Fernandes",
+    "parent1.naturalidade.municipality": "Florianópolis",
+    "parent1.naturalidade.uf": "SC",
+    "parent2.grandparents_names": "Clara Freitas Ribeiro e Paulo Fernandes Cardoso",
+    "parent2.name": "Rafael Ribeiro Cardoso",
+    "parent2.naturalidade.municipality": "Porto Alegre",
+    "parent2.naturalidade.uf": "RS",
+    "pregnancy.dum_known": false,
+    "pregnancy.estimation_method": "Exame físico",
+    "pregnancy.last_menstrual_period": null,
+    "pregnancy.prenatal_start_month": 1,
+    "pregnancy.prenatal_visits": 14,
+    "pregnancy.reported_weeks": 39,
+    "pregnancy.weeks": 39,
+    "registration.date": "1982-01-30",
+    "registration.dnv_number": "00768107280",
+    "registration.matricula": "24136001551982100136248008030840",
+    "registration.number": "80308",
+    "registration.office.municipality": "Florianópolis",
+    "registration.office.name": "1º Ofício de Registro Civil das Pessoas Naturais",
+    "registration.office.uf": "SC",
+    "registration.place.summary": "Florianópolis - SC",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 4,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}

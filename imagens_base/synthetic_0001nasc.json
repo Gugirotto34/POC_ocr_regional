@@ -1,0 +1,679 @@
+{
+  "document_id": "synthetic_0001",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Lucas Almeida Santos",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Lucas Almeida Santos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "484.352.081-09",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "48435208109",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "498850.01.55.1985.1.00277.212.0085439-43",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "49885001551985100277212008543943",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "14 de janeiro de 1985",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "1985-01-14",
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-01-14",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "14",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-01-14",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "01",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-01-14",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "1985",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-01-14",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "07:03",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "07:03",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Porto Alegre",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "Porto Alegre",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "RS",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "Porto Alegre",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "Porto Alegre",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "RS",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "MASCULINO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "M",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Marcelo Correia Santos",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Marcelo Correia Santos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Recife",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Recife",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "PE",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "PE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Amanda Gomes Correia e Vinícius Rodrigues Santos",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Amanda Gomes Correia e Vinícius Rodrigues Santos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "Gabriela Rodrigues Almeida",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.name",
+        "value": "Gabriela Rodrigues Almeida",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "Salvador",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.municipality",
+        "value": "Salvador",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "Gabriela Batista Rodrigues e Carolina Moreira Almeida",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "semantic": {
+        "key": "parent2.grandparents_names",
+        "value": "Gabriela Batista Rodrigues e Carolina Moreira Almeida",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "01 de março de 1985",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "1985-03-01",
+      "semantic": {
+        "key": "registration.date",
+        "value": "1985-03-01",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-44618928-2",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "44618928",
+        "check_digit": "2",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00446189282",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ]
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "294956",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "294956",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Daniela Lopes Moreira",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Daniela Lopes Moreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Porto Alegre - RS",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Porto Alegre - RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Rua dos Andradas, nº 2199, Centro Histórico, CEP 90010-000, Porto Alegre - RS",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Rua dos Andradas, nº 2199, Centro Histórico, CEP 90010-000, Porto Alegre - RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Porto Alegre - RS, dois de fevereiro de mil novecentos e oitenta e seis",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Porto Alegre - RS, dois de fevereiro de mil novecentos e oitenta e seis",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Alice Costa Correia",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Alice Costa Correia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": 7.318,
+    "contrast": 0.9577,
+    "tint_bgr": [
+      1.0061,
+      0.9656,
+      1.0604
+    ],
+    "gradient_strength": 0.0931,
+    "shadow_strength": 0.2254,
+    "noise_sigma": 4.3256,
+    "blur_sigma": 0.0867,
+    "jpeg_quality": 68,
+    "rotation_degrees": 0.1451
+  },
+  "semantic_version": "2",
+  "semantic_seed": 675565635298294495,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Não se aplica",
+    "birth.date": "1985-01-14",
+    "birth.delivery_type": "Vaginal",
+    "birth.establishment.cnes": "2776061",
+    "birth.establishment.name": "Hospital Universitário",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "90010000",
+    "birth.place.ibge": "4314902",
+    "birth.place.municipality": "Porto Alegre",
+    "birth.place.neighborhood": "Centro Histórico",
+    "birth.place.number": "2508",
+    "birth.place.street": "Rua dos Andradas",
+    "birth.place.summary": "Hospital Universitário, Porto Alegre - RS",
+    "birth.place.uf": "RS",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "07:03",
+    "birth.twins": false,
+    "certificate.clerk_name": "Alice Costa Correia",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "1986-02-02",
+    "certificate.issue_summary": "Porto Alegre - RS, dois de fevereiro de mil novecentos e oitenta e seis",
+    "father.age": 39,
+    "father.birth_date": "1945-06-06",
+    "father.name": "Marcelo Correia Santos",
+    "filling.date": "1985-01-19",
+    "filling.responsible.document_number": "737725",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "Tatiane Santos Costa",
+    "filling.responsible.role": "Médico",
+    "mother.age": 32,
+    "mother.birth_date": "1952-03-31",
+    "mother.cns": "864733466033625",
+    "mother.cpf": "12809535434",
+    "mother.marital_status": "União estável",
+    "mother.name": "Gabriela Rodrigues Almeida",
+    "mother.naturalidade": "São Paulo",
+    "mother.obstetric.cesareans": 1,
+    "mother.obstetric.fetal_losses": 0,
+    "mother.obstetric.live_births": 4,
+    "mother.obstetric.previous_pregnancies": 5,
+    "mother.obstetric.vaginal_births": 4,
+    "mother.occupation": "Advogada",
+    "mother.occupation_cbo": null,
+    "mother.race": "Parda",
+    "mother.residence.cep": "90010000",
+    "mother.residence.complement": "Fundos",
+    "mother.residence.ibge": "4314902",
+    "mother.residence.municipality": "Porto Alegre",
+    "mother.residence.neighborhood": "Centro Histórico",
+    "mother.residence.number": "2680",
+    "mother.residence.street": "Rua dos Andradas",
+    "mother.residence.uf": "RS",
+    "mother.schooling": "Superior incompleto",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 9,
+    "newborn.apgar_5min": 10,
+    "newborn.cpf": "48435208109",
+    "newborn.head_circumference_cm": 31,
+    "newborn.length_tenths_cm": 486,
+    "newborn.name": "Lucas Almeida Santos",
+    "newborn.naturalidade": "Porto Alegre",
+    "newborn.naturalidade.uf": "RS",
+    "newborn.race": "Parda",
+    "newborn.sex": "M",
+    "newborn.weight_g": 2359,
+    "office.address": "Rua dos Andradas, nº 2199, Centro Histórico, CEP 90010-000, Porto Alegre - RS",
+    "office.city_uf": "Porto Alegre - RS",
+    "office.cns": "294956",
+    "office.official_name": "Daniela Lopes Moreira",
+    "parent1.grandparents_names": "Amanda Gomes Correia e Vinícius Rodrigues Santos",
+    "parent1.name": "Marcelo Correia Santos",
+    "parent1.naturalidade.municipality": "Recife",
+    "parent1.naturalidade.uf": "PE",
+    "parent2.grandparents_names": "Gabriela Batista Rodrigues e Carolina Moreira Almeida",
+    "parent2.name": "Gabriela Rodrigues Almeida",
+    "parent2.naturalidade.municipality": "Salvador",
+    "parent2.naturalidade.uf": "BA",
+    "pregnancy.dum_known": true,
+    "pregnancy.estimation_method": null,
+    "pregnancy.last_menstrual_period": "1984-05-21",
+    "pregnancy.prenatal_start_month": 1,
+    "pregnancy.prenatal_visits": 14,
+    "pregnancy.reported_weeks": null,
+    "pregnancy.weeks": 34,
+    "registration.date": "1985-03-01",
+    "registration.dnv_number": "00446189282",
+    "registration.matricula": "49885001551985100277212008543943",
+    "registration.number": "85439",
+    "registration.office.municipality": "Porto Alegre",
+    "registration.office.name": "1º Ofício de Registro Civil das Pessoas Naturais",
+    "registration.office.uf": "RS",
+    "registration.place.summary": "Porto Alegre - RS",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 1,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}

@@ -1,0 +1,745 @@
+{
+  "document_id": "synthetic_0006",
+  "template_id": "certidao_obito",
+  "source_template": "certidao_obito",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Sandra Castro Machado",
+      "bbox": [
+        1020,
+        682,
+        1430,
+        726
+      ],
+      "semantic": {
+        "key": "deceased.name",
+        "value": "Sandra Castro Machado",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "324.177.116-48",
+      "bbox": [
+        209,
+        775,
+        2243,
+        835
+      ],
+      "semantic": {
+        "key": "deceased.cpf",
+        "value": "32417711648",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "116766.01.55.1991.4.00021.117.0234295-69",
+      "bbox": [
+        735,
+        915,
+        1715,
+        964
+      ],
+      "semantic": {
+        "key": "death_registration.matricula",
+        "value": "11676601551991400021117023429569",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_obito_extenso",
+      "label": "Data do falecimento (por extenso)",
+      "value": "30 de agosto de 1991",
+      "bbox": [
+        209,
+        1022,
+        1417,
+        1073
+      ],
+      "date": "1991-08-30",
+      "semantic": {
+        "key": "death.date",
+        "value": "1991-08-30",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_obito",
+      "label": "Dia",
+      "value": "30",
+      "bbox": [
+        1301,
+        1022,
+        1417,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1991-08-30",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_obito",
+      "label": "Mês",
+      "value": "08",
+      "bbox": [
+        1478,
+        1022,
+        1653,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1991-08-30",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_obito",
+      "label": "Ano",
+      "value": "1991",
+      "bbox": [
+        1715,
+        1022,
+        1860,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1991-08-30",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_obito",
+      "label": "Horário do falecimento",
+      "value": "05:22",
+      "bbox": [
+        1922,
+        1022,
+        2243,
+        1073
+      ],
+      "semantic": {
+        "key": "death.time",
+        "value": "05:22",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_falecimento",
+      "label": "Local de falecimento",
+      "value": "Avenida Central",
+      "bbox": [
+        209,
+        1113,
+        1417,
+        1163
+      ]
+    },
+    {
+      "field_id": "municipio_falecimento",
+      "label": "Município de falecimento",
+      "value": "Brasília",
+      "bbox": [
+        1478,
+        1113,
+        2008,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_falecimento",
+      "label": "UF",
+      "value": "DF",
+      "bbox": [
+        2069,
+        1113,
+        2243,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        209,
+        1203,
+        649,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "estado_civil",
+      "label": "Estado civil",
+      "value": "SOLTEIRO(A)",
+      "bbox": [
+        701,
+        1203,
+        1122,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.marital_status",
+        "value": "SOLTEIRO(A)",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_ultimo_conjuge",
+      "label": "Nome do último cônjuge ou convivente",
+      "value": "",
+      "bbox": [
+        1183,
+        1203,
+        2243,
+        1254
+      ],
+      "blank": true,
+      "semantic": {
+        "key": "deceased.spouse_name",
+        "value": null,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "idade",
+      "label": "Idade",
+      "value": "69",
+      "bbox": [
+        209,
+        1300,
+        384,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.age",
+        "value": 69,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia (nascimento)",
+      "value": "16",
+      "bbox": [
+        445,
+        1300,
+        561,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1922-04-16",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês (nascimento)",
+      "value": "04",
+      "bbox": [
+        622,
+        1300,
+        738,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1922-04-16",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano (nascimento)",
+      "value": "1922",
+      "bbox": [
+        799,
+        1300,
+        944,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1922-04-16",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Florianópolis",
+      "bbox": [
+        1006,
+        1300,
+        2008,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.municipality",
+        "value": "Florianópolis",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "SC",
+      "bbox": [
+        2069,
+        1300,
+        2243,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.uf",
+        "value": "SC",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitores",
+      "label": "Nome do(a)s Genitor(es)",
+      "value": "Bruna Costa Castro; Antônio Nascimento Machado",
+      "bbox": [
+        209,
+        1390,
+        2243,
+        1440
+      ],
+      "semantic": {
+        "key": "deceased.parents_names",
+        "value": "Bruna Costa Castro; Antônio Nascimento Machado",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "medico_testemunhas",
+      "label": "Nome do médico ou das testemunhas",
+      "value": "Lucas Martins Pereira",
+      "bbox": [
+        209,
+        1571,
+        1506,
+        1621
+      ]
+    },
+    {
+      "field_id": "crm_uf",
+      "label": "Número do documento (CRM/UF)",
+      "value": "23998",
+      "bbox": [
+        1567,
+        1571,
+        2243,
+        1621
+      ],
+      "semantic": {
+        "key": "certifier.registration",
+        "value": "23998",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_sepultamento",
+      "label": "Local de sepultamento / Cremação",
+      "value": "Cemitério Municipal de Brasília",
+      "bbox": [
+        209,
+        1661,
+        1033,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.place",
+        "value": "Cemitério Municipal de Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_sepultamento",
+      "label": "Município (sepultamento)",
+      "value": "Brasília",
+      "bbox": [
+        1094,
+        1661,
+        2008,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_sepultamento",
+      "label": "UF (sepultamento)",
+      "value": "DF",
+      "bbox": [
+        2069,
+        1661,
+        2243,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro do óbito, por extenso",
+      "value": "18 de setembro de 1991",
+      "bbox": [
+        209,
+        1751,
+        1535,
+        1802
+      ],
+      "date": "1991-09-18",
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1991-09-18",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_registro",
+      "label": "Dia",
+      "value": "18",
+      "bbox": [
+        1597,
+        1772,
+        1713,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1991-09-18",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_registro",
+      "label": "Mês",
+      "value": "09",
+      "bbox": [
+        1774,
+        1772,
+        2008,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1991-09-18",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_registro",
+      "label": "Ano",
+      "value": "1991",
+      "bbox": [
+        2069,
+        1772,
+        2243,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1991-09-18",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "nome_declarante",
+      "label": "Nome do Declarante",
+      "value": "Maria Teixeira Oliveira",
+      "bbox": [
+        209,
+        1842,
+        851,
+        1943
+      ],
+      "semantic": {
+        "key": "death_registration.declarant_name",
+        "value": "Maria Teixeira Oliveira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "existencia_bens",
+      "label": "Existência de bens",
+      "value": "SIM",
+      "bbox": [
+        902,
+        1842,
+        1224,
+        1943
+      ]
+    },
+    {
+      "field_id": "existencia_filhos",
+      "label": "Existência de filhos",
+      "value": "Vinícius Ribeiro Machado, 38 anos; Amanda Oliveira Machado, 35 anos; Valentina Lima Machado, 27 anos",
+      "bbox": [
+        1286,
+        1842,
+        2243,
+        1943
+      ],
+      "semantic": {
+        "key": "deceased.children_summary",
+        "value": "Vinícius Ribeiro Machado, 38 anos; Amanda Oliveira Machado, 35 anos; Valentina Lima Machado, 27 anos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "Belo Horizonte",
+      "bbox": [
+        209,
+        2012,
+        2243,
+        2063
+      ]
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        2103,
+        2243,
+        2153
+      ]
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "325841",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "325841",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Amanda Lopes Machado",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Amanda Lopes Machado",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Brasília - DF",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Brasília - DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "SBS Quadra 2, nº 148, Asa Sul, CEP 70040-902, Brasília - DF",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "SBS Quadra 2, nº 148, Asa Sul, CEP 70040-902, Brasília - DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Brasília - DF, onze de outubro de mil novecentos e noventa e dois",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Brasília - DF, onze de outubro de mil novecentos e noventa e dois",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Thiago Moreira Cardoso",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Thiago Moreira Cardoso",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "ESCREVENTE SUBSTITUTO",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "ESCREVENTE SUBSTITUTO",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": false
+  },
+  "semantic_version": "2",
+  "semantic_seed": 12121029667003275375,
+  "semantic_context": "declaracao_obito",
+  "semantic_record": {
+    "burial.municipality": "Brasília",
+    "burial.place": "Cemitério Municipal de Brasília",
+    "burial.uf": "DF",
+    "certificate.clerk_name": "Thiago Moreira Cardoso",
+    "certificate.clerk_role": "ESCREVENTE SUBSTITUTO",
+    "certificate.issue_date": "1992-10-11",
+    "certificate.issue_summary": "Brasília - DF, onze de outubro de mil novecentos e noventa e dois",
+    "certifier.name": "Daniel Dias Souza",
+    "certifier.registration": "23998",
+    "certifier.role": "1",
+    "death.autopsy": "2",
+    "death.date": "1991-08-30",
+    "death.medical_assistance": "1",
+    "death.place.category": "1",
+    "death.place.establishment.name": "Maternidade Nossa Senhora da Conceição",
+    "death.place.ibge": "5300108",
+    "death.place.municipality": "Brasília",
+    "death.place.uf": "DF",
+    "death.time": "05:22",
+    "death.type": "2",
+    "death_registration.date": "1991-09-18",
+    "death_registration.declarant_name": "Maria Teixeira Oliveira",
+    "death_registration.matricula": "11676601551991400021117023429569",
+    "death_registration.number": "203517",
+    "death_registration.office.municipality": "Brasília",
+    "death_registration.office.name": "Cartório de Registro Civil das Pessoas Naturais",
+    "death_registration.office.uf": "DF",
+    "death_registration.place.summary": "Brasília - DF",
+    "deceased.age": 69,
+    "deceased.birth_date": "1922-04-16",
+    "deceased.children_summary": "Vinícius Ribeiro Machado, 38 anos; Amanda Oliveira Machado, 35 anos; Valentina Lima Machado, 27 anos",
+    "deceased.cpf": "32417711648",
+    "deceased.father_name": "Antônio Nascimento Machado",
+    "deceased.marital_status": "SOLTEIRO(A)",
+    "deceased.mother_name": "Bruna Costa Castro",
+    "deceased.name": "Sandra Castro Machado",
+    "deceased.naturalidade": "Florianópolis - SC",
+    "deceased.naturalidade.municipality": "Florianópolis",
+    "deceased.naturalidade.uf": "SC",
+    "deceased.occupation": "Comerciante",
+    "deceased.occupation_cbo": null,
+    "deceased.parents_names": "Bruna Costa Castro; Antônio Nascimento Machado",
+    "deceased.residence.cep": "01001000",
+    "deceased.residence.ibge": "3550308",
+    "deceased.residence.municipality": "São Paulo",
+    "deceased.residence.neighborhood": "Sé",
+    "deceased.residence.number": "227",
+    "deceased.residence.street": "Praça da Sé",
+    "deceased.residence.uf": "SP",
+    "deceased.sex": "F",
+    "deceased.spouse_name": null,
+    "office.address": "SBS Quadra 2, nº 148, Asa Sul, CEP 70040-902, Brasília - DF",
+    "office.city_uf": "Brasília - DF",
+    "office.cns": "325841",
+    "office.official_name": "Amanda Lopes Machado"
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 1310058351,
+    "index": 6,
+    "mapping_sha256": "644a98637f1cf7a86103e3bf729000e9c621f95df6d28b2b216781f504039f33",
+    "template_sha256": "7ef2ee05213e54452313facde4f8e05c0c7e9b59020f9eb3bbf7e208cec0ef69"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 1310058351
+}

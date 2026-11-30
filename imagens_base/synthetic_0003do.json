@@ -1,0 +1,1754 @@
+{
+  "document_id": "synthetic_0003",
+  "template_id": "do_v1",
+  "source_template": "do",
+  "fields": [
+    {
+      "field_id": "1",
+      "label": "Tipo de óbito",
+      "value": "2",
+      "bbox": [
+        464,
+        444,
+        645,
+        536
+      ],
+      "elements": [
+        {
+          "element_id": "tipo_obito_fetal",
+          "label": "Fetal",
+          "value": "1",
+          "bbox": [
+            488,
+            482,
+            515,
+            502
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "tipo_obito_nao_fetal",
+          "label": "Não Fetal",
+          "value": "2",
+          "bbox": [
+            488,
+            509,
+            515,
+            529
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "upper_stroke",
+            "requested_value": "I"
+          }
+        }
+      ],
+      "semantic": {
+        "key": "death.type",
+        "value": "2",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "2",
+      "label": "Data do óbito",
+      "value": "27081997",
+      "bbox": [
+        651,
+        478,
+        1030,
+        533
+      ],
+      "elements": [
+        {
+          "element_id": "data_obito_d0",
+          "label": "Data do óbito D0",
+          "bbox": [
+            653,
+            478,
+            696,
+            533
+          ],
+          "index": 0,
+          "value": "2"
+        },
+        {
+          "element_id": "data_obito_d1",
+          "label": "Data do óbito D1",
+          "bbox": [
+            700,
+            478,
+            743,
+            533
+          ],
+          "index": 1,
+          "value": "7"
+        },
+        {
+          "element_id": "data_obito_m0",
+          "label": "Data do óbito M0",
+          "bbox": [
+            747,
+            478,
+            790,
+            533
+          ],
+          "index": 2,
+          "value": "0"
+        },
+        {
+          "element_id": "data_obito_m1",
+          "label": "Data do óbito M1",
+          "bbox": [
+            794,
+            478,
+            837,
+            533
+          ],
+          "index": 3,
+          "value": "8"
+        },
+        {
+          "element_id": "data_obito_y0",
+          "label": "Data do óbito Y0",
+          "bbox": [
+            841,
+            478,
+            884,
+            533
+          ],
+          "index": 4,
+          "value": "1"
+        },
+        {
+          "element_id": "data_obito_y1",
+          "label": "Data do óbito Y1",
+          "bbox": [
+            888,
+            478,
+            932,
+            533
+          ],
+          "index": 5,
+          "value": "9"
+        },
+        {
+          "element_id": "data_obito_y2",
+          "label": "Data do óbito Y2",
+          "bbox": [
+            936,
+            478,
+            980,
+            533
+          ],
+          "index": 6,
+          "value": "9"
+        },
+        {
+          "element_id": "data_obito_y3",
+          "label": "Data do óbito Y3",
+          "bbox": [
+            984,
+            478,
+            1028,
+            533
+          ],
+          "index": 7,
+          "value": "7"
+        }
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1997-08-27",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "2_hora",
+      "label": "Data do óbito - Hora",
+      "value": "04:35",
+      "bbox": [
+        1035,
+        478,
+        1125,
+        533
+      ],
+      "semantic": {
+        "key": "death.time",
+        "value": "04:35",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "4",
+      "label": "Naturalidade",
+      "value": "Rio de Janeiro - RJ",
+      "bbox": [
+        1653,
+        462,
+        2118,
+        514
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade",
+        "value": "Rio de Janeiro - RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "5",
+      "label": "Nome do Falecido",
+      "value": "Cecília Rodrigues Rocha",
+      "bbox": [
+        469,
+        567,
+        2118,
+        609
+      ],
+      "semantic": {
+        "key": "deceased.name",
+        "value": "Cecília Rodrigues Rocha",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "6",
+      "label": "Nome do Pai",
+      "value": "Thiago Cardoso Rocha",
+      "bbox": [
+        469,
+        642,
+        1313,
+        689
+      ],
+      "semantic": {
+        "key": "deceased.father_name",
+        "value": "Thiago Cardoso Rocha",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "7",
+      "label": "Nome da Mãe",
+      "value": "Rafaela Almeida Rodrigues",
+      "bbox": [
+        1331,
+        642,
+        2118,
+        689
+      ],
+      "semantic": {
+        "key": "deceased.mother_name",
+        "value": "Rafaela Almeida Rodrigues",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "8",
+      "label": "Data de nascimento",
+      "value": "13031949",
+      "bbox": [
+        469,
+        738,
+        850,
+        792
+      ],
+      "elements": [
+        {
+          "element_id": "data_nascimento_d0",
+          "label": "Data de nascimento D0",
+          "bbox": [
+            471,
+            738,
+            516,
+            792
+          ],
+          "index": 0,
+          "value": "1"
+        },
+        {
+          "element_id": "data_nascimento_d1",
+          "label": "Data de nascimento D1",
+          "bbox": [
+            520,
+            738,
+            563,
+            792
+          ],
+          "index": 1,
+          "value": "3"
+        },
+        {
+          "element_id": "data_nascimento_m0",
+          "label": "Data de nascimento M0",
+          "bbox": [
+            567,
+            738,
+            610,
+            792
+          ],
+          "index": 2,
+          "value": "0"
+        },
+        {
+          "element_id": "data_nascimento_m1",
+          "label": "Data de nascimento M1",
+          "bbox": [
+            614,
+            738,
+            657,
+            792
+          ],
+          "index": 3,
+          "value": "3"
+        },
+        {
+          "element_id": "data_nascimento_y0",
+          "label": "Data de nascimento Y0",
+          "bbox": [
+            661,
+            738,
+            705,
+            792
+          ],
+          "index": 4,
+          "value": "1"
+        },
+        {
+          "element_id": "data_nascimento_y1",
+          "label": "Data de nascimento Y1",
+          "bbox": [
+            709,
+            738,
+            752,
+            792
+          ],
+          "index": 5,
+          "value": "9"
+        },
+        {
+          "element_id": "data_nascimento_y2",
+          "label": "Data de nascimento Y2",
+          "bbox": [
+            756,
+            738,
+            800,
+            792
+          ],
+          "index": 6,
+          "value": "4"
+        },
+        {
+          "element_id": "data_nascimento_y3",
+          "label": "Data de nascimento Y3",
+          "bbox": [
+            804,
+            738,
+            848,
+            792
+          ],
+          "index": 7,
+          "value": "9"
+        }
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1949-03-13",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "9_anos",
+      "label": "Idade - Anos completos",
+      "value": "48",
+      "bbox": [
+        861,
+        735,
+        1000,
+        792
+      ],
+      "semantic": {
+        "key": "deceased.age",
+        "value": 48,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "10",
+      "label": "Sexo",
+      "value": "F",
+      "bbox": [
+        1376,
+        694,
+        1524,
+        795
+      ],
+      "elements": [
+        {
+          "element_id": "sexo_masculino",
+          "label": "M - Masc.",
+          "value": "M",
+          "bbox": [
+            1379,
+            719,
+            1406,
+            739
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "sexo_feminino",
+          "label": "F - Fem.",
+          "value": "F",
+          "bbox": [
+            1379,
+            743,
+            1406,
+            763
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "x",
+            "requested_value": "x"
+          }
+        },
+        {
+          "element_id": "sexo_ignorado",
+          "label": "I - Ignorado",
+          "value": "I",
+          "bbox": [
+            1379,
+            769,
+            1406,
+            789
+          ],
+          "checked": false
+        }
+      ],
+      "semantic": {
+        "key": "deceased.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "14",
+      "label": "Ocupação habitual",
+      "value": "Comerciante",
+      "bbox": [
+        1241,
+        860,
+        1870,
+        913
+      ],
+      "semantic": {
+        "key": "deceased.occupation",
+        "value": "Comerciante",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "14_codigo_cbo",
+      "label": "Ocupação habitual - Código CBO 2002",
+      "value": "",
+      "bbox": [
+        1874,
+        868,
+        2122,
+        912
+      ],
+      "blank": true,
+      "semantic": {
+        "key": "deceased.occupation_cbo",
+        "value": null,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "15",
+      "label": "Logradouro (rua, praça, avenida, etc.)",
+      "value": "Rua dos Andradas",
+      "bbox": [
+        469,
+        948,
+        1373,
+        987
+      ],
+      "semantic": {
+        "key": "deceased.residence.street",
+        "value": "Rua dos Andradas",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "15_numero",
+      "label": "Logradouro - Número",
+      "value": "1510",
+      "bbox": [
+        1382,
+        948,
+        1544,
+        987
+      ],
+      "semantic": {
+        "key": "deceased.residence.number",
+        "value": "1510",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "16",
+      "label": "CEP",
+      "value": "90010000",
+      "bbox": [
+        1749,
+        945,
+        2122,
+        989
+      ],
+      "elements": [
+        {
+          "element_id": "cep_0",
+          "label": "CEP 1",
+          "bbox": [
+            1751,
+            945,
+            1794,
+            989
+          ],
+          "index": 0,
+          "value": "9"
+        },
+        {
+          "element_id": "cep_1",
+          "label": "CEP 2",
+          "bbox": [
+            1798,
+            945,
+            1840,
+            989
+          ],
+          "index": 1,
+          "value": "0"
+        },
+        {
+          "element_id": "cep_2",
+          "label": "CEP 3",
+          "bbox": [
+            1844,
+            945,
+            1887,
+            989
+          ],
+          "index": 2,
+          "value": "0"
+        },
+        {
+          "element_id": "cep_3",
+          "label": "CEP 4",
+          "bbox": [
+            1891,
+            945,
+            1934,
+            989
+          ],
+          "index": 3,
+          "value": "1"
+        },
+        {
+          "element_id": "cep_4",
+          "label": "CEP 5",
+          "bbox": [
+            1938,
+            945,
+            1980,
+            989
+          ],
+          "index": 4,
+          "value": "0"
+        },
+        {
+          "element_id": "cep_5",
+          "label": "CEP 6",
+          "bbox": [
+            1984,
+            945,
+            2027,
+            989
+          ],
+          "index": 5,
+          "value": "0"
+        },
+        {
+          "element_id": "cep_6",
+          "label": "CEP 7",
+          "bbox": [
+            2031,
+            945,
+            2073,
+            989
+          ],
+          "index": 6,
+          "value": "0"
+        },
+        {
+          "element_id": "cep_7",
+          "label": "CEP 8",
+          "bbox": [
+            2077,
+            945,
+            2120,
+            989
+          ],
+          "index": 7,
+          "value": "0"
+        }
+      ],
+      "semantic": {
+        "key": "deceased.residence.cep",
+        "value": "90010000",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "17",
+      "label": "Bairro/Distrito",
+      "value": "Centro Histórico",
+      "bbox": [
+        469,
+        1020,
+        942,
+        1059
+      ],
+      "semantic": {
+        "key": "deceased.residence.neighborhood",
+        "value": "Centro Histórico",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "18",
+      "label": "Município de residência",
+      "value": "Porto Alegre",
+      "bbox": [
+        1109,
+        1020,
+        1680,
+        1059
+      ],
+      "semantic": {
+        "key": "deceased.residence.municipality",
+        "value": "Porto Alegre",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "18_codigo",
+      "label": "Município de residência - Código (IBGE)",
+      "value": "4314902",
+      "bbox": [
+        1684,
+        1020,
+        2014,
+        1060
+      ],
+      "elements": [
+        {
+          "element_id": "mun_res_codigo_0",
+          "label": "Município de residência - Código (IBGE) 1",
+          "bbox": [
+            1686,
+            1020,
+            1730,
+            1060
+          ],
+          "index": 0,
+          "value": "4"
+        },
+        {
+          "element_id": "mun_res_codigo_1",
+          "label": "Município de residência - Código (IBGE) 2",
+          "bbox": [
+            1734,
+            1020,
+            1778,
+            1060
+          ],
+          "index": 1,
+          "value": "3"
+        },
+        {
+          "element_id": "mun_res_codigo_2",
+          "label": "Município de residência - Código (IBGE) 3",
+          "bbox": [
+            1782,
+            1020,
+            1825,
+            1060
+          ],
+          "index": 2,
+          "value": "1"
+        },
+        {
+          "element_id": "mun_res_codigo_3",
+          "label": "Município de residência - Código (IBGE) 4",
+          "bbox": [
+            1829,
+            1020,
+            1872,
+            1060
+          ],
+          "index": 3,
+          "value": "4"
+        },
+        {
+          "element_id": "mun_res_codigo_4",
+          "label": "Município de residência - Código (IBGE) 5",
+          "bbox": [
+            1876,
+            1020,
+            1919,
+            1060
+          ],
+          "index": 4,
+          "value": "9"
+        },
+        {
+          "element_id": "mun_res_codigo_5",
+          "label": "Município de residência - Código (IBGE) 6",
+          "bbox": [
+            1923,
+            1020,
+            1966,
+            1060
+          ],
+          "index": 5,
+          "value": "0"
+        },
+        {
+          "element_id": "mun_res_codigo_6",
+          "label": "Município de residência - Código (IBGE) 7",
+          "bbox": [
+            1970,
+            1020,
+            2012,
+            1060
+          ],
+          "index": 6,
+          "value": "2"
+        }
+      ],
+      "semantic": {
+        "key": "deceased.residence.ibge",
+        "value": "4314902",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "19",
+      "label": "UF",
+      "value": "RS",
+      "bbox": [
+        2032,
+        1020,
+        2122,
+        1060
+      ],
+      "elements": [
+        {
+          "element_id": "uf_res_0",
+          "label": "UF 1",
+          "bbox": [
+            2034,
+            1020,
+            2078,
+            1060
+          ],
+          "index": 0,
+          "value": "R"
+        },
+        {
+          "element_id": "uf_res_1",
+          "label": "UF 2",
+          "bbox": [
+            2082,
+            1020,
+            2120,
+            1060
+          ],
+          "index": 1,
+          "value": "S"
+        }
+      ],
+      "semantic": {
+        "key": "deceased.residence.uf",
+        "value": "RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "20",
+      "label": "Local de ocorrência do óbito",
+      "value": "1",
+      "bbox": [
+        464,
+        1080,
+        1007,
+        1166
+      ],
+      "elements": [
+        {
+          "element_id": "local_ocorrencia_hospital",
+          "label": "Hospital",
+          "value": "1",
+          "bbox": [
+            488,
+            1111,
+            515,
+            1131
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "middle_stroke",
+            "requested_value": "I"
+          }
+        },
+        {
+          "element_id": "local_ocorrencia_outros_estab",
+          "label": "Outros estab. saúde",
+          "value": "2",
+          "bbox": [
+            488,
+            1136,
+            515,
+            1156
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "local_ocorrencia_domicilio",
+          "label": "Domicílio",
+          "value": "3",
+          "bbox": [
+            708,
+            1111,
+            735,
+            1131
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "local_ocorrencia_via_publica",
+          "label": "Via pública",
+          "value": "4",
+          "bbox": [
+            708,
+            1136,
+            735,
+            1156
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "local_ocorrencia_outros",
+          "label": "Outros",
+          "value": "5",
+          "bbox": [
+            845,
+            1111,
+            872,
+            1131
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "local_ocorrencia_ignorado",
+          "label": "Ignorado",
+          "value": "9",
+          "bbox": [
+            959,
+            1124,
+            986,
+            1144
+          ],
+          "checked": false
+        }
+      ],
+      "semantic": {
+        "key": "death.place.category",
+        "value": "1",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "21",
+      "label": "Estabelecimento",
+      "value": "Maternidade Santa Mônica",
+      "bbox": [
+        1022,
+        1110,
+        1792,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.establishment.name",
+        "value": "Maternidade Santa Mônica",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "25",
+      "label": "Município de ocorrência",
+      "value": "Porto Alegre",
+      "bbox": [
+        1105,
+        1275,
+        1674,
+        1311
+      ],
+      "semantic": {
+        "key": "death.place.municipality",
+        "value": "Porto Alegre",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "25_codigo",
+      "label": "Município de ocorrência - Código (IBGE)",
+      "value": "4314902",
+      "bbox": [
+        1678,
+        1273,
+        2007,
+        1312
+      ],
+      "elements": [
+        {
+          "element_id": "mun_ocor_codigo_0",
+          "label": "Município de ocorrência - Código (IBGE) 1",
+          "bbox": [
+            1680,
+            1273,
+            1725,
+            1312
+          ],
+          "index": 0,
+          "value": "4"
+        },
+        {
+          "element_id": "mun_ocor_codigo_1",
+          "label": "Município de ocorrência - Código (IBGE) 2",
+          "bbox": [
+            1729,
+            1273,
+            1773,
+            1312
+          ],
+          "index": 1,
+          "value": "3"
+        },
+        {
+          "element_id": "mun_ocor_codigo_2",
+          "label": "Município de ocorrência - Código (IBGE) 3",
+          "bbox": [
+            1777,
+            1273,
+            1820,
+            1312
+          ],
+          "index": 2,
+          "value": "1"
+        },
+        {
+          "element_id": "mun_ocor_codigo_3",
+          "label": "Município de ocorrência - Código (IBGE) 4",
+          "bbox": [
+            1824,
+            1273,
+            1866,
+            1312
+          ],
+          "index": 3,
+          "value": "4"
+        },
+        {
+          "element_id": "mun_ocor_codigo_4",
+          "label": "Município de ocorrência - Código (IBGE) 5",
+          "bbox": [
+            1870,
+            1273,
+            1913,
+            1312
+          ],
+          "index": 4,
+          "value": "9"
+        },
+        {
+          "element_id": "mun_ocor_codigo_5",
+          "label": "Município de ocorrência - Código (IBGE) 6",
+          "bbox": [
+            1917,
+            1273,
+            1960,
+            1312
+          ],
+          "index": 5,
+          "value": "0"
+        },
+        {
+          "element_id": "mun_ocor_codigo_6",
+          "label": "Município de ocorrência - Código (IBGE) 7",
+          "bbox": [
+            1964,
+            1273,
+            2005,
+            1312
+          ],
+          "index": 6,
+          "value": "2"
+        }
+      ],
+      "semantic": {
+        "key": "death.place.ibge",
+        "value": "4314902",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "26",
+      "label": "UF",
+      "value": "RS",
+      "bbox": [
+        2025,
+        1273,
+        2122,
+        1312
+      ],
+      "elements": [
+        {
+          "element_id": "uf_ocor_0",
+          "label": "UF 1",
+          "bbox": [
+            2027,
+            1273,
+            2072,
+            1312
+          ],
+          "index": 0,
+          "value": "R"
+        },
+        {
+          "element_id": "uf_ocor_1",
+          "label": "UF 2",
+          "bbox": [
+            2076,
+            1273,
+            2120,
+            1312
+          ],
+          "index": 1,
+          "value": "S"
+        }
+      ],
+      "semantic": {
+        "key": "death.place.uf",
+        "value": "RS",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "38",
+      "label": "Recebeu assist. médica durante a doença que ocasionou a morte?",
+      "value": "1",
+      "bbox": [
+        1287,
+        1690,
+        1702,
+        1795
+      ],
+      "elements": [
+        {
+          "element_id": "assist_medica_sim",
+          "label": "Sim",
+          "value": "1",
+          "bbox": [
+            1308,
+            1760,
+            1335,
+            1780
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "middle_stroke",
+            "requested_value": "I"
+          }
+        },
+        {
+          "element_id": "assist_medica_nao",
+          "label": "Não",
+          "value": "2",
+          "bbox": [
+            1446,
+            1760,
+            1473,
+            1780
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "assist_medica_ignorado",
+          "label": "Ignorado",
+          "value": "9",
+          "bbox": [
+            1572,
+            1760,
+            1599,
+            1780
+          ],
+          "checked": false
+        }
+      ],
+      "semantic": {
+        "key": "death.medical_assistance",
+        "value": "1",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "39",
+      "label": "Diagnóstico confirmado por necrópsia?",
+      "value": "2",
+      "bbox": [
+        1702,
+        1690,
+        2122,
+        1795
+      ],
+      "elements": [
+        {
+          "element_id": "necropsia_sim",
+          "label": "Sim",
+          "value": "1",
+          "bbox": [
+            1728,
+            1743,
+            1755,
+            1763
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "necropsia_nao",
+          "label": "Não",
+          "value": "2",
+          "bbox": [
+            1866,
+            1743,
+            1893,
+            1763
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "middle_stroke",
+            "requested_value": "I"
+          }
+        },
+        {
+          "element_id": "necropsia_ignorado",
+          "label": "Ignorado",
+          "value": "9",
+          "bbox": [
+            1992,
+            1743,
+            2019,
+            1763
+          ],
+          "checked": false
+        }
+      ],
+      "semantic": {
+        "key": "death.autopsy",
+        "value": "2",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "41",
+      "label": "Nome do Médico",
+      "value": "Lucas Martins Vieira",
+      "bbox": [
+        469,
+        2275,
+        1193,
+        2319
+      ],
+      "semantic": {
+        "key": "certifier.name",
+        "value": "Lucas Martins Vieira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "42",
+      "label": "CRM",
+      "value": "770959",
+      "bbox": [
+        1202,
+        2275,
+        1379,
+        2319
+      ],
+      "semantic": {
+        "key": "certifier.registration",
+        "value": "770959",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "43",
+      "label": "Óbito atestado por Médico",
+      "value": "1",
+      "bbox": [
+        1383,
+        2238,
+        1660,
+        2324
+      ],
+      "elements": [
+        {
+          "element_id": "atestante_assistente",
+          "label": "Assistente",
+          "value": "1",
+          "bbox": [
+            1405,
+            2260,
+            1432,
+            2280
+          ],
+          "checked": true,
+          "rendering": {
+            "backend": "font",
+            "mark_variant": "middle_stroke",
+            "requested_value": "I"
+          }
+        },
+        {
+          "element_id": "atestante_substituto",
+          "label": "Substituto",
+          "value": "2",
+          "bbox": [
+            1405,
+            2281,
+            1432,
+            2301
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "atestante_iml",
+          "label": "IML",
+          "value": "3",
+          "bbox": [
+            1405,
+            2303,
+            1432,
+            2323
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "atestante_svo",
+          "label": "SVO",
+          "value": "4",
+          "bbox": [
+            1563,
+            2260,
+            1590,
+            2280
+          ],
+          "checked": false
+        },
+        {
+          "element_id": "atestante_outro",
+          "label": "Outro",
+          "value": "5",
+          "bbox": [
+            1563,
+            2281,
+            1590,
+            2301
+          ],
+          "checked": false
+        }
+      ],
+      "semantic": {
+        "key": "certifier.role",
+        "value": "1",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "46",
+      "label": "Data do atestado",
+      "value": "27081997",
+      "bbox": [
+        945,
+        2357,
+        1325,
+        2403
+      ],
+      "elements": [
+        {
+          "element_id": "data_atestado_d0",
+          "label": "Data do atestado D0",
+          "bbox": [
+            947,
+            2357,
+            990,
+            2403
+          ],
+          "index": 0,
+          "value": "2"
+        },
+        {
+          "element_id": "data_atestado_d1",
+          "label": "Data do atestado D1",
+          "bbox": [
+            994,
+            2357,
+            1038,
+            2403
+          ],
+          "index": 1,
+          "value": "7"
+        },
+        {
+          "element_id": "data_atestado_m0",
+          "label": "Data do atestado M0",
+          "bbox": [
+            1042,
+            2357,
+            1086,
+            2403
+          ],
+          "index": 2,
+          "value": "0"
+        },
+        {
+          "element_id": "data_atestado_m1",
+          "label": "Data do atestado M1",
+          "bbox": [
+            1090,
+            2357,
+            1133,
+            2403
+          ],
+          "index": 3,
+          "value": "8"
+        },
+        {
+          "element_id": "data_atestado_y0",
+          "label": "Data do atestado Y0",
+          "bbox": [
+            1137,
+            2357,
+            1180,
+            2403
+          ],
+          "index": 4,
+          "value": "1"
+        },
+        {
+          "element_id": "data_atestado_y1",
+          "label": "Data do atestado Y1",
+          "bbox": [
+            1184,
+            2357,
+            1228,
+            2403
+          ],
+          "index": 5,
+          "value": "9"
+        },
+        {
+          "element_id": "data_atestado_y2",
+          "label": "Data do atestado Y2",
+          "bbox": [
+            1232,
+            2357,
+            1276,
+            2403
+          ],
+          "index": 6,
+          "value": "9"
+        },
+        {
+          "element_id": "data_atestado_y3",
+          "label": "Data do atestado Y3",
+          "bbox": [
+            1280,
+            2357,
+            1323,
+            2403
+          ],
+          "index": 7,
+          "value": "7"
+        }
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1997-08-27",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "53",
+      "label": "Cartório",
+      "value": "1º Ofício de Registro Civil das Pessoas Naturais",
+      "bbox": [
+        469,
+        2752,
+        1244,
+        2793
+      ],
+      "semantic": {
+        "key": "death_registration.office.name",
+        "value": "1º Ofício de Registro Civil das Pessoas Naturais",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "54",
+      "label": "Registro",
+      "value": "111135",
+      "bbox": [
+        1459,
+        2752,
+        1742,
+        2794
+      ],
+      "elements": [
+        {
+          "element_id": "registro_0",
+          "label": "Registro 1",
+          "bbox": [
+            1461,
+            2752,
+            1504,
+            2794
+          ],
+          "index": 0,
+          "value": "1"
+        },
+        {
+          "element_id": "registro_1",
+          "label": "Registro 2",
+          "bbox": [
+            1508,
+            2752,
+            1551,
+            2794
+          ],
+          "index": 1,
+          "value": "1"
+        },
+        {
+          "element_id": "registro_2",
+          "label": "Registro 3",
+          "bbox": [
+            1555,
+            2752,
+            1598,
+            2794
+          ],
+          "index": 2,
+          "value": "1"
+        },
+        {
+          "element_id": "registro_3",
+          "label": "Registro 4",
+          "bbox": [
+            1602,
+            2752,
+            1646,
+            2794
+          ],
+          "index": 3,
+          "value": "1"
+        },
+        {
+          "element_id": "registro_4",
+          "label": "Registro 5",
+          "bbox": [
+            1650,
+            2752,
+            1693,
+            2794
+          ],
+          "index": 4,
+          "value": "3"
+        },
+        {
+          "element_id": "registro_5",
+          "label": "Registro 6",
+          "bbox": [
+            1697,
+            2752,
+            1740,
+            2794
+          ],
+          "index": 5,
+          "value": "5"
+        }
+      ],
+      "semantic": {
+        "key": "death_registration.number",
+        "value": "111135",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "55",
+      "label": "Data (do registro)",
+      "value": "15091997",
+      "bbox": [
+        1742,
+        2752,
+        2122,
+        2794
+      ],
+      "elements": [
+        {
+          "element_id": "data_registro_d0",
+          "label": "Data (do registro) D0",
+          "bbox": [
+            1744,
+            2752,
+            1789,
+            2794
+          ],
+          "index": 0,
+          "value": "1"
+        },
+        {
+          "element_id": "data_registro_d1",
+          "label": "Data (do registro) D1",
+          "bbox": [
+            1793,
+            2752,
+            1838,
+            2794
+          ],
+          "index": 1,
+          "value": "5"
+        },
+        {
+          "element_id": "data_registro_m0",
+          "label": "Data (do registro) M0",
+          "bbox": [
+            1842,
+            2752,
+            1882,
+            2794
+          ],
+          "index": 2,
+          "value": "0"
+        },
+        {
+          "element_id": "data_registro_m1",
+          "label": "Data (do registro) M1",
+          "bbox": [
+            1886,
+            2752,
+            1931,
+            2794
+          ],
+          "index": 3,
+          "value": "9"
+        },
+        {
+          "element_id": "data_registro_y0",
+          "label": "Data (do registro) Y0",
+          "bbox": [
+            1935,
+            2752,
+            1977,
+            2794
+          ],
+          "index": 4,
+          "value": "1"
+        },
+        {
+          "element_id": "data_registro_y1",
+          "label": "Data (do registro) Y1",
+          "bbox": [
+            1981,
+            2752,
+            2024,
+            2794
+          ],
+          "index": 5,
+          "value": "9"
+        },
+        {
+          "element_id": "data_registro_y2",
+          "label": "Data (do registro) Y2",
+          "bbox": [
+            2028,
+            2752,
+            2071,
+            2794
+          ],
+          "index": 6,
+          "value": "9"
+        },
+        {
+          "element_id": "data_registro_y3",
+          "label": "Data (do registro) Y3",
+          "bbox": [
+            2075,
+            2752,
+            2120,
+            2794
+          ],
+          "index": 7,
+          "value": "7"
+        }
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1997-09-15",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "56",
+      "label": "Município (do cartório)",
+      "value": "Salvador",
+      "bbox": [
+        469,
+        2826,
+        2012,
+        2865
+      ],
+      "semantic": {
+        "key": "death_registration.office.municipality",
+        "value": "Salvador",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "57",
+      "label": "UF (do cartório)",
+      "value": "BA",
+      "bbox": [
+        2029,
+        2826,
+        2122,
+        2866
+      ],
+      "elements": [
+        {
+          "element_id": "uf_cartorio_0",
+          "label": "UF (do cartório) 1",
+          "bbox": [
+            2031,
+            2826,
+            2074,
+            2866
+          ],
+          "index": 0,
+          "value": "B"
+        },
+        {
+          "element_id": "uf_cartorio_1",
+          "label": "UF (do cartório) 2",
+          "bbox": [
+            2078,
+            2826,
+            2120,
+            2866
+          ],
+          "index": 1,
+          "value": "A"
+        }
+      ],
+      "semantic": {
+        "key": "death_registration.office.uf",
+        "value": "BA",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": false
+  },
+  "semantic_version": "2",
+  "semantic_seed": 2842284930823434200,
+  "semantic_context": "declaracao_obito",
+  "semantic_record": {
+    "certifier.name": "Lucas Martins Vieira",
+    "certifier.registration": "770959",
+    "certifier.role": "1",
+    "death.autopsy": "2",
+    "death.date": "1997-08-27",
+    "death.medical_assistance": "1",
+    "death.place.category": "1",
+    "death.place.establishment.name": "Maternidade Santa Mônica",
+    "death.place.ibge": "4314902",
+    "death.place.municipality": "Porto Alegre",
+    "death.place.uf": "RS",
+    "death.time": "04:35",
+    "death.type": "2",
+    "death_registration.date": "1997-09-15",
+    "death_registration.declarant_name": "Antônio Ribeiro Ferreira",
+    "death_registration.matricula": "19122501551997400365193023231098",
+    "death_registration.number": "111135",
+    "death_registration.office.municipality": "Salvador",
+    "death_registration.office.name": "1º Ofício de Registro Civil das Pessoas Naturais",
+    "death_registration.office.uf": "BA",
+    "death_registration.place.summary": "Salvador - BA",
+    "deceased.age": 48,
+    "deceased.birth_date": "1949-03-13",
+    "deceased.children_summary": "Não",
+    "deceased.cpf": "06257491380",
+    "deceased.father_name": "Thiago Cardoso Rocha",
+    "deceased.marital_status": "SEPARADO(A) JUDICIALMENTE",
+    "deceased.mother_name": "Rafaela Almeida Rodrigues",
+    "deceased.name": "Cecília Rodrigues Rocha",
+    "deceased.naturalidade": "Rio de Janeiro - RJ",
+    "deceased.naturalidade.municipality": "Rio de Janeiro",
+    "deceased.naturalidade.uf": "RJ",
+    "deceased.occupation": "Comerciante",
+    "deceased.occupation_cbo": null,
+    "deceased.parents_names": "Rafaela Almeida Rodrigues; Thiago Cardoso Rocha",
+    "deceased.residence.cep": "90010000",
+    "deceased.residence.ibge": "4314902",
+    "deceased.residence.municipality": "Porto Alegre",
+    "deceased.residence.neighborhood": "Centro Histórico",
+    "deceased.residence.number": "1510",
+    "deceased.residence.street": "Rua dos Andradas",
+    "deceased.residence.uf": "RS",
+    "deceased.sex": "F",
+    "deceased.spouse_name": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3961816294,
+    "index": 3,
+    "mapping_sha256": "654f5c67fd190c789c1f19a2f6331e103177b44e710c384cb68e0dd72b6d60b9",
+    "template_sha256": "a21872c3b130f409ebbc3f49a757ed9a9d6caf7264f9e6c65086b7ea322a135d"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3961816294
+}

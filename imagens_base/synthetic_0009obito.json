@@ -1,0 +1,744 @@
+{
+  "document_id": "synthetic_0009",
+  "template_id": "certidao_obito",
+  "source_template": "certidao_obito",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Rafael Martins",
+      "bbox": [
+        1020,
+        682,
+        1430,
+        726
+      ],
+      "semantic": {
+        "key": "deceased.name",
+        "value": "Rafael Martins",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "628.431.449-30",
+      "bbox": [
+        209,
+        775,
+        2243,
+        835
+      ],
+      "semantic": {
+        "key": "deceased.cpf",
+        "value": "62843144930",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "103895.01.55.1989.4.00032.007.0200864-77",
+      "bbox": [
+        735,
+        915,
+        1715,
+        964
+      ],
+      "semantic": {
+        "key": "death_registration.matricula",
+        "value": "10389501551989400032007020086477",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_obito_extenso",
+      "label": "Data do falecimento (por extenso)",
+      "value": "16 de setembro de 1989",
+      "bbox": [
+        209,
+        1022,
+        1417,
+        1073
+      ],
+      "date": "1989-09-16",
+      "semantic": {
+        "key": "death.date",
+        "value": "1989-09-16",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_obito",
+      "label": "Dia",
+      "value": "16",
+      "bbox": [
+        1301,
+        1022,
+        1417,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1989-09-16",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_obito",
+      "label": "Mês",
+      "value": "09",
+      "bbox": [
+        1478,
+        1022,
+        1653,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1989-09-16",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_obito",
+      "label": "Ano",
+      "value": "1989",
+      "bbox": [
+        1715,
+        1022,
+        1860,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "1989-09-16",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_obito",
+      "label": "Horário do falecimento",
+      "value": "02:41",
+      "bbox": [
+        1922,
+        1022,
+        2243,
+        1073
+      ],
+      "semantic": {
+        "key": "death.time",
+        "value": "02:41",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_falecimento",
+      "label": "Local de falecimento",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        1113,
+        1417,
+        1163
+      ]
+    },
+    {
+      "field_id": "municipio_falecimento",
+      "label": "Município de falecimento",
+      "value": "Goiânia",
+      "bbox": [
+        1478,
+        1113,
+        2008,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_falecimento",
+      "label": "UF",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1113,
+        2243,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "MASCULINO",
+      "bbox": [
+        209,
+        1203,
+        649,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.sex",
+        "value": "M",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "estado_civil",
+      "label": "Estado civil",
+      "value": "CASADO(A)",
+      "bbox": [
+        701,
+        1203,
+        1122,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.marital_status",
+        "value": "CASADO(A)",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_ultimo_conjuge",
+      "label": "Nome do último cônjuge ou convivente",
+      "value": "Valentina Ramos Carvalho",
+      "bbox": [
+        1183,
+        1203,
+        2243,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.spouse_name",
+        "value": "Valentina Ramos Carvalho",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "idade",
+      "label": "Idade",
+      "value": "80",
+      "bbox": [
+        209,
+        1300,
+        384,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.age",
+        "value": 80,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia (nascimento)",
+      "value": "19",
+      "bbox": [
+        445,
+        1300,
+        561,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1909-06-19",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês (nascimento)",
+      "value": "06",
+      "bbox": [
+        622,
+        1300,
+        738,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1909-06-19",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano (nascimento)",
+      "value": "1909",
+      "bbox": [
+        799,
+        1300,
+        944,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1909-06-19",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Curitiba",
+      "bbox": [
+        1006,
+        1300,
+        2008,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.municipality",
+        "value": "Curitiba",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "PR",
+      "bbox": [
+        2069,
+        1300,
+        2243,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.uf",
+        "value": "PR",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitores",
+      "label": "Nome do(a)s Genitor(es)",
+      "value": "Luana Martins; Eduardo Ferreira Almeida",
+      "bbox": [
+        209,
+        1390,
+        2243,
+        1440
+      ],
+      "semantic": {
+        "key": "deceased.parents_names",
+        "value": "Luana Martins; Eduardo Ferreira Almeida",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "medico_testemunhas",
+      "label": "Nome do médico ou das testemunhas",
+      "value": "Gabriel Costa Santos",
+      "bbox": [
+        209,
+        1571,
+        1506,
+        1621
+      ]
+    },
+    {
+      "field_id": "crm_uf",
+      "label": "Número do documento (CRM/UF)",
+      "value": "606622",
+      "bbox": [
+        1567,
+        1571,
+        2243,
+        1621
+      ],
+      "semantic": {
+        "key": "certifier.registration",
+        "value": "606622",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_sepultamento",
+      "label": "Local de sepultamento / Cremação",
+      "value": "Cemitério Municipal de Goiânia",
+      "bbox": [
+        209,
+        1661,
+        1033,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.place",
+        "value": "Cemitério Municipal de Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_sepultamento",
+      "label": "Município (sepultamento)",
+      "value": "Goiânia",
+      "bbox": [
+        1094,
+        1661,
+        2008,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_sepultamento",
+      "label": "UF (sepultamento)",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1661,
+        2243,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro do óbito, por extenso",
+      "value": "24 de novembro de 1989",
+      "bbox": [
+        209,
+        1751,
+        1535,
+        1802
+      ],
+      "date": "1989-11-24",
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1989-11-24",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_registro",
+      "label": "Dia",
+      "value": "24",
+      "bbox": [
+        1597,
+        1772,
+        1713,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1989-11-24",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_registro",
+      "label": "Mês",
+      "value": "11",
+      "bbox": [
+        1774,
+        1772,
+        2008,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1989-11-24",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_registro",
+      "label": "Ano",
+      "value": "1989",
+      "bbox": [
+        2069,
+        1772,
+        2243,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "1989-11-24",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "nome_declarante",
+      "label": "Nome do Declarante",
+      "value": "Tatiane Oliveira Ribeiro",
+      "bbox": [
+        209,
+        1842,
+        851,
+        1943
+      ],
+      "semantic": {
+        "key": "death_registration.declarant_name",
+        "value": "Tatiane Oliveira Ribeiro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "existencia_bens",
+      "label": "Existência de bens",
+      "value": "NÃO",
+      "bbox": [
+        902,
+        1842,
+        1224,
+        1943
+      ]
+    },
+    {
+      "field_id": "existencia_filhos",
+      "label": "Existência de filhos",
+      "value": "Matheus Barbosa Martins, 61 anos; Sandra Fernandes Martins, 50 anos; Letícia Santos Martins, 38 anos",
+      "bbox": [
+        1286,
+        1842,
+        2243,
+        1943
+      ],
+      "semantic": {
+        "key": "deceased.children_summary",
+        "value": "Matheus Barbosa Martins, 61 anos; Sandra Fernandes Martins, 50 anos; Letícia Santos Martins, 38 anos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        2012,
+        2243,
+        2063
+      ]
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        2103,
+        2243,
+        2153
+      ]
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "076686",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "076686",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Pedro Nunes Campos",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Pedro Nunes Campos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Goiânia - GO",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Avenida Goiás, nº 48, Setor Central, CEP 74003-010, Goiânia - GO",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Avenida Goiás, nº 48, Setor Central, CEP 74003-010, Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Goiânia - GO, quinze de junho de mil novecentos e noventa",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Goiânia - GO, quinze de junho de mil novecentos e noventa",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Amanda Ferreira Almeida",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Amanda Ferreira Almeida",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": false
+  },
+  "semantic_version": "2",
+  "semantic_seed": 7745568452556780178,
+  "semantic_context": "declaracao_obito",
+  "semantic_record": {
+    "burial.municipality": "Goiânia",
+    "burial.place": "Cemitério Municipal de Goiânia",
+    "burial.uf": "GO",
+    "certificate.clerk_name": "Amanda Ferreira Almeida",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "1990-06-15",
+    "certificate.issue_summary": "Goiânia - GO, quinze de junho de mil novecentos e noventa",
+    "certifier.name": "Sofia Ribeiro Campos",
+    "certifier.registration": "606622",
+    "certifier.role": "1",
+    "death.autopsy": "2",
+    "death.date": "1989-09-16",
+    "death.medical_assistance": "1",
+    "death.place.category": "1",
+    "death.place.establishment.name": "Maternidade Nossa Senhora da Conceição",
+    "death.place.ibge": "5208707",
+    "death.place.municipality": "Goiânia",
+    "death.place.uf": "GO",
+    "death.time": "02:41",
+    "death.type": "2",
+    "death_registration.date": "1989-11-24",
+    "death_registration.declarant_name": "Tatiane Oliveira Ribeiro",
+    "death_registration.matricula": "10389501551989400032007020086477",
+    "death_registration.number": "147314",
+    "death_registration.office.municipality": "Goiânia",
+    "death_registration.office.name": "Cartório do 1º Subdistrito",
+    "death_registration.office.uf": "GO",
+    "death_registration.place.summary": "Goiânia - GO",
+    "deceased.age": 80,
+    "deceased.birth_date": "1909-06-19",
+    "deceased.children_summary": "Matheus Barbosa Martins, 61 anos; Sandra Fernandes Martins, 50 anos; Letícia Santos Martins, 38 anos",
+    "deceased.cpf": "62843144930",
+    "deceased.father_name": "Eduardo Ferreira Almeida",
+    "deceased.marital_status": "CASADO(A)",
+    "deceased.mother_name": "Luana Martins",
+    "deceased.name": "Rafael Martins",
+    "deceased.naturalidade": "Curitiba - PR",
+    "deceased.naturalidade.municipality": "Curitiba",
+    "deceased.naturalidade.uf": "PR",
+    "deceased.occupation": "Advogada",
+    "deceased.occupation_cbo": null,
+    "deceased.parents_names": "Luana Martins; Eduardo Ferreira Almeida",
+    "deceased.residence.cep": "74003010",
+    "deceased.residence.ibge": "5208707",
+    "deceased.residence.municipality": "Goiânia",
+    "deceased.residence.neighborhood": "Setor Central",
+    "deceased.residence.number": "2678",
+    "deceased.residence.street": "Avenida Goiás",
+    "deceased.residence.uf": "GO",
+    "deceased.sex": "M",
+    "deceased.spouse_name": "Valentina Ramos Carvalho",
+    "office.address": "Avenida Goiás, nº 48, Setor Central, CEP 74003-010, Goiânia - GO",
+    "office.city_uf": "Goiânia - GO",
+    "office.cns": "076686",
+    "office.official_name": "Pedro Nunes Campos"
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 1310058351,
+    "index": 9,
+    "mapping_sha256": "644a98637f1cf7a86103e3bf729000e9c621f95df6d28b2b216781f504039f33",
+    "template_sha256": "7ef2ee05213e54452313facde4f8e05c0c7e9b59020f9eb3bbf7e208cec0ef69"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 1310058351
+}

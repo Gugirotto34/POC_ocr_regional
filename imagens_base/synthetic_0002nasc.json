@@ -1,0 +1,679 @@
+{
+  "document_id": "synthetic_0002",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Renata Araújo Campos",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Renata Araújo Campos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "697.799.335-90",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "69779933590",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "685085.01.55.1985.1.00224.030.0143397-04",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "68508501551985100224030014339704",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "03 de junho de 1985",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "1985-06-03",
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-06-03",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "03",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-06-03",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "06",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-06-03",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "1985",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1985-06-03",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "11:48",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "11:48",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "São Paulo",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "São Paulo",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "SP",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "SP",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "São Paulo",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "São Paulo",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "SP",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "SP",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Felipe Vieira Campos",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Felipe Vieira Campos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Brasília",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "DF",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Vitória Dias Vieira e Vinícius Oliveira Campos",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Vitória Dias Vieira e Vinícius Oliveira Campos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "Eduardo Moreira Araújo",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.name",
+        "value": "Eduardo Moreira Araújo",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "Brasília",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "DF",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "05 de junho de 1985",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "1985-06-05",
+      "semantic": {
+        "key": "registration.date",
+        "value": "1985-06-05",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-57728721-6",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "57728721",
+        "check_digit": "6",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00577287216",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "São Paulo",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ]
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "907648",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "907648",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Bruno Silva Carvalho",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Bruno Silva Carvalho",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "São Paulo - SP",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "São Paulo - SP",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Praça da Sé, nº 514, Sé, CEP 01001-000, São Paulo - SP",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Praça da Sé, nº 514, Sé, CEP 01001-000, São Paulo - SP",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "São Paulo - SP, quinze de maio de mil novecentos e oitenta e seis",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "São Paulo - SP, quinze de maio de mil novecentos e oitenta e seis",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Renata Mendes Nascimento",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Renata Mendes Nascimento",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL SUBSTITUTO",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL SUBSTITUTO",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": -10.5542,
+    "contrast": 0.9487,
+    "tint_bgr": [
+      0.9955,
+      1.0149,
+      1.0582
+    ],
+    "gradient_strength": 0.136,
+    "shadow_strength": 0.1845,
+    "noise_sigma": 2.6231,
+    "blur_sigma": 0.56,
+    "jpeg_quality": 77,
+    "rotation_degrees": -0.1171
+  },
+  "semantic_version": "2",
+  "semantic_seed": 3721432044918044769,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Ignorado",
+    "birth.date": "1985-06-03",
+    "birth.delivery_type": "Cesáreo",
+    "birth.establishment.cnes": "7298820",
+    "birth.establishment.name": "Hospital Municipal",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "01001000",
+    "birth.place.ibge": "3550308",
+    "birth.place.municipality": "São Paulo",
+    "birth.place.neighborhood": "Sé",
+    "birth.place.number": "2290",
+    "birth.place.street": "Praça da Sé",
+    "birth.place.summary": "Hospital Municipal, São Paulo - SP",
+    "birth.place.uf": "SP",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "11:48",
+    "birth.twins": false,
+    "certificate.clerk_name": "Renata Mendes Nascimento",
+    "certificate.clerk_role": "OFICIAL SUBSTITUTO",
+    "certificate.issue_date": "1986-05-15",
+    "certificate.issue_summary": "São Paulo - SP, quinze de maio de mil novecentos e oitenta e seis",
+    "father.age": 33,
+    "father.birth_date": "1951-07-09",
+    "father.name": "Felipe Vieira Campos",
+    "filling.date": "1985-06-05",
+    "filling.responsible.document_number": "938728",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "Tatiane Santos Pereira",
+    "filling.responsible.role": "Médico",
+    "mother.age": 34,
+    "mother.birth_date": "1951-03-18",
+    "mother.cns": "895448245652451",
+    "mother.cpf": "78743379303",
+    "mother.marital_status": "União estável",
+    "mother.name": "Eduardo Moreira Araújo",
+    "mother.naturalidade": "São Paulo",
+    "mother.obstetric.cesareans": 0,
+    "mother.obstetric.fetal_losses": 1,
+    "mother.obstetric.live_births": 1,
+    "mother.obstetric.previous_pregnancies": 2,
+    "mother.obstetric.vaginal_births": 1,
+    "mother.occupation": "Engenheira",
+    "mother.occupation_cbo": null,
+    "mother.race": "Branca",
+    "mother.residence.cep": "01001000",
+    "mother.residence.complement": "Casa 2",
+    "mother.residence.ibge": "3550308",
+    "mother.residence.municipality": "São Paulo",
+    "mother.residence.neighborhood": "Sé",
+    "mother.residence.number": "2168",
+    "mother.residence.street": "Praça da Sé",
+    "mother.residence.uf": "SP",
+    "mother.schooling": "Médio (antigo 2º grau)",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 10,
+    "newborn.apgar_5min": 10,
+    "newborn.cpf": "69779933590",
+    "newborn.head_circumference_cm": 33,
+    "newborn.length_tenths_cm": 492,
+    "newborn.name": "Renata Araújo Campos",
+    "newborn.naturalidade": "São Paulo",
+    "newborn.naturalidade.uf": "SP",
+    "newborn.race": "Parda",
+    "newborn.sex": "F",
+    "newborn.weight_g": 2753,
+    "office.address": "Praça da Sé, nº 514, Sé, CEP 01001-000, São Paulo - SP",
+    "office.city_uf": "São Paulo - SP",
+    "office.cns": "907648",
+    "office.official_name": "Bruno Silva Carvalho",
+    "parent1.grandparents_names": "Vitória Dias Vieira e Vinícius Oliveira Campos",
+    "parent1.name": "Felipe Vieira Campos",
+    "parent1.naturalidade.municipality": "Brasília",
+    "parent1.naturalidade.uf": "DF",
+    "parent2.grandparents_names": "Beatriz Ramos Moreira e Bruno Oliveira Araújo",
+    "parent2.name": "Eduardo Moreira Araújo",
+    "parent2.naturalidade.municipality": "Brasília",
+    "parent2.naturalidade.uf": "DF",
+    "pregnancy.dum_known": true,
+    "pregnancy.estimation_method": null,
+    "pregnancy.last_menstrual_period": "1984-08-31",
+    "pregnancy.prenatal_start_month": 3,
+    "pregnancy.prenatal_visits": 10,
+    "pregnancy.reported_weeks": null,
+    "pregnancy.weeks": 39,
+    "registration.date": "1985-06-05",
+    "registration.dnv_number": "00577287216",
+    "registration.matricula": "68508501551985100224030014339704",
+    "registration.number": "143397",
+    "registration.office.municipality": "São Paulo",
+    "registration.office.name": "Cartório do 2º Subdistrito",
+    "registration.office.uf": "SP",
+    "registration.place.summary": "São Paulo - SP",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 2,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}

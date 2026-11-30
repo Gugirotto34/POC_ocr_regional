@@ -1,0 +1,684 @@
+{
+  "document_id": "synthetic_0010",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Maria Souza Pinto",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Maria Souza Pinto",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "819.308.987-11",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "81930898711",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "620797.01.55.2023.1.00305.110.0244371-36",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "62079701552023100305110024437136",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "17 de novembro de 2022",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "2022-11-17",
+      "semantic": {
+        "key": "birth.date",
+        "value": "2022-11-17",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "17",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "2022-11-17",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "11",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "2022-11-17",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "2022",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "2022-11-17",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "22:52",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "22:52",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Rio de Janeiro",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "Rio de Janeiro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "RJ",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Belo Horizonte",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "Rio de Janeiro",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "Rio de Janeiro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "RJ",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Eduardo Ramos Pinto",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Eduardo Ramos Pinto",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Recife",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Recife",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "PE",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "PE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Patrícia Silva Ramos e Pedro Castro Pinto",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Patrícia Silva Ramos e Pedro Castro Pinto",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "Fernanda Santos Souza",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.name",
+        "value": "Fernanda Santos Souza",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "CE",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.uf",
+        "value": "CE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "Mariana Rodrigues Santos e Fernanda Campos Souza",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "semantic": {
+        "key": "parent2.grandparents_names",
+        "value": "Mariana Rodrigues Santos e Fernanda Campos Souza",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true,
+      "semantic": {
+        "key": "twin.name_matricula",
+        "value": null,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "19 de janeiro de 2023",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "2023-01-19",
+      "semantic": {
+        "key": "registration.date",
+        "value": "2023-01-19",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-21542526-8",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "21542526",
+        "check_digit": "8",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00215425268",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ]
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "216140",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "216140",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Fernanda Ramos Vieira",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Fernanda Ramos Vieira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Rio de Janeiro - RJ",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Rio de Janeiro - RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Rua da Assembleia, nº 176, Centro, CEP 20040-002, Rio de Janeiro - RJ",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Rua da Assembleia, nº 176, Centro, CEP 20040-002, Rio de Janeiro - RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Rio de Janeiro - RJ, vinte e três de maio de dois mil e vinte e três",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Rio de Janeiro - RJ, vinte e três de maio de dois mil e vinte e três",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "João Teixeira Pinto",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "João Teixeira Pinto",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "ESCREVENTE SUBSTITUTO",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "ESCREVENTE SUBSTITUTO",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": -1.1447,
+    "contrast": 0.9618,
+    "tint_bgr": [
+      1.0093,
+      1.0064,
+      1.0623
+    ],
+    "gradient_strength": 0.1379,
+    "shadow_strength": 0.2039,
+    "noise_sigma": 5.8232,
+    "blur_sigma": 0.2778,
+    "jpeg_quality": 73,
+    "rotation_degrees": -0.1627
+  },
+  "semantic_version": "2",
+  "semantic_seed": 10812218778483434098,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Ignorado",
+    "birth.date": "2022-11-17",
+    "birth.delivery_type": "Cesáreo",
+    "birth.establishment.cnes": "8005821",
+    "birth.establishment.name": "Santa Casa de Misericórdia",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "20040002",
+    "birth.place.ibge": "3304557",
+    "birth.place.municipality": "Rio de Janeiro",
+    "birth.place.neighborhood": "Centro",
+    "birth.place.number": "145",
+    "birth.place.street": "Rua da Assembleia",
+    "birth.place.summary": "Santa Casa de Misericórdia, Rio de Janeiro - RJ",
+    "birth.place.uf": "RJ",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "22:52",
+    "birth.twins": false,
+    "certificate.clerk_name": "João Teixeira Pinto",
+    "certificate.clerk_role": "ESCREVENTE SUBSTITUTO",
+    "certificate.issue_date": "2023-05-23",
+    "certificate.issue_summary": "Rio de Janeiro - RJ, vinte e três de maio de dois mil e vinte e três",
+    "father.age": 26,
+    "father.birth_date": "1996-07-26",
+    "father.name": "Eduardo Ramos Pinto",
+    "filling.date": "2022-11-17",
+    "filling.responsible.document_number": "361268",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "José Fernandes Carvalho",
+    "filling.responsible.role": "Médico",
+    "mother.age": 37,
+    "mother.birth_date": "1985-09-06",
+    "mother.cns": "764911516945975",
+    "mother.cpf": "62018305883",
+    "mother.marital_status": "Solteira(o)",
+    "mother.name": "Fernanda Santos Souza",
+    "mother.naturalidade": "Recife",
+    "mother.obstetric.cesareans": 0,
+    "mother.obstetric.fetal_losses": 0,
+    "mother.obstetric.live_births": 0,
+    "mother.obstetric.previous_pregnancies": 0,
+    "mother.obstetric.vaginal_births": 0,
+    "mother.occupation": "Professora",
+    "mother.occupation_cbo": null,
+    "mother.race": "Branca",
+    "mother.residence.cep": "20040002",
+    "mother.residence.complement": "Apto 101",
+    "mother.residence.ibge": "3304557",
+    "mother.residence.municipality": "Rio de Janeiro",
+    "mother.residence.neighborhood": "Centro",
+    "mother.residence.number": "276",
+    "mother.residence.street": "Rua da Assembleia",
+    "mother.residence.uf": "RJ",
+    "mother.schooling": "Superior completo",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 10,
+    "newborn.apgar_5min": 10,
+    "newborn.cpf": "81930898711",
+    "newborn.head_circumference_cm": 37,
+    "newborn.length_tenths_cm": 519,
+    "newborn.name": "Maria Souza Pinto",
+    "newborn.naturalidade": "Rio de Janeiro",
+    "newborn.naturalidade.uf": "RJ",
+    "newborn.race": "Parda",
+    "newborn.sex": "F",
+    "newborn.weight_g": 2867,
+    "office.address": "Rua da Assembleia, nº 176, Centro, CEP 20040-002, Rio de Janeiro - RJ",
+    "office.city_uf": "Rio de Janeiro - RJ",
+    "office.cns": "216140",
+    "office.official_name": "Fernanda Ramos Vieira",
+    "parent1.grandparents_names": "Patrícia Silva Ramos e Pedro Castro Pinto",
+    "parent1.name": "Eduardo Ramos Pinto",
+    "parent1.naturalidade.municipality": "Recife",
+    "parent1.naturalidade.uf": "PE",
+    "parent2.grandparents_names": "Mariana Rodrigues Santos e Fernanda Campos Souza",
+    "parent2.name": "Fernanda Santos Souza",
+    "parent2.naturalidade.municipality": "Fortaleza",
+    "parent2.naturalidade.uf": "CE",
+    "pregnancy.dum_known": true,
+    "pregnancy.estimation_method": null,
+    "pregnancy.last_menstrual_period": "2022-01-28",
+    "pregnancy.prenatal_start_month": 8,
+    "pregnancy.prenatal_visits": 7,
+    "pregnancy.reported_weeks": null,
+    "pregnancy.weeks": 41,
+    "registration.date": "2023-01-19",
+    "registration.dnv_number": "00215425268",
+    "registration.matricula": "62079701552023100305110024437136",
+    "registration.number": "244371",
+    "registration.office.municipality": "Rio de Janeiro",
+    "registration.office.name": "2º Ofício de Registro Civil das Pessoas Naturais",
+    "registration.office.uf": "RJ",
+    "registration.place.summary": "Rio de Janeiro - RJ",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 10,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}

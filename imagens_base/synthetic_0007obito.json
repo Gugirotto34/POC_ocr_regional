@@ -1,0 +1,746 @@
+{
+  "document_id": "synthetic_0007",
+  "template_id": "certidao_obito",
+  "source_template": "certidao_obito",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Jéssica Mendes Rodrigues",
+      "bbox": [
+        1020,
+        682,
+        1430,
+        726
+      ],
+      "semantic": {
+        "key": "deceased.name",
+        "value": "Jéssica Mendes Rodrigues",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "676.386.191-53",
+      "bbox": [
+        209,
+        775,
+        2243,
+        835
+      ],
+      "semantic": {
+        "key": "deceased.cpf",
+        "value": "67638619153",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "335516.01.55.2019.4.00127.071.0135083-25",
+      "bbox": [
+        735,
+        915,
+        1715,
+        964
+      ],
+      "semantic": {
+        "key": "death_registration.matricula",
+        "value": "33551601552019400127071013508325",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_obito_extenso",
+      "label": "Data do falecimento (por extenso)",
+      "value": "16 de julho de 2019",
+      "bbox": [
+        209,
+        1022,
+        1417,
+        1073
+      ],
+      "date": "2019-07-16",
+      "semantic": {
+        "key": "death.date",
+        "value": "2019-07-16",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_obito",
+      "label": "Dia",
+      "value": "16",
+      "bbox": [
+        1301,
+        1022,
+        1417,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2019-07-16",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_obito",
+      "label": "Mês",
+      "value": "07",
+      "bbox": [
+        1478,
+        1022,
+        1653,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2019-07-16",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_obito",
+      "label": "Ano",
+      "value": "2019",
+      "bbox": [
+        1715,
+        1022,
+        1860,
+        1073
+      ],
+      "semantic": {
+        "key": "death.date",
+        "value": "2019-07-16",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_obito",
+      "label": "Horário do falecimento",
+      "value": "15:43",
+      "bbox": [
+        1922,
+        1022,
+        2243,
+        1073
+      ],
+      "semantic": {
+        "key": "death.time",
+        "value": "15:43",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_falecimento",
+      "label": "Local de falecimento",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        1113,
+        1417,
+        1163
+      ]
+    },
+    {
+      "field_id": "municipio_falecimento",
+      "label": "Município de falecimento",
+      "value": "Brasília",
+      "bbox": [
+        1478,
+        1113,
+        2008,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_falecimento",
+      "label": "UF",
+      "value": "DF",
+      "bbox": [
+        2069,
+        1113,
+        2243,
+        1163
+      ],
+      "semantic": {
+        "key": "death.place.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        209,
+        1203,
+        649,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "estado_civil",
+      "label": "Estado civil",
+      "value": "CASADO(A)",
+      "bbox": [
+        701,
+        1203,
+        1122,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.marital_status",
+        "value": "CASADO(A)",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_ultimo_conjuge",
+      "label": "Nome do último cônjuge ou convivente",
+      "value": "Diego Freitas Ribeiro",
+      "bbox": [
+        1183,
+        1203,
+        2243,
+        1254
+      ],
+      "semantic": {
+        "key": "deceased.spouse_name",
+        "value": "Diego Freitas Ribeiro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "idade",
+      "label": "Idade",
+      "value": "74",
+      "bbox": [
+        209,
+        1300,
+        384,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.age",
+        "value": 74,
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia (nascimento)",
+      "value": "08",
+      "bbox": [
+        445,
+        1300,
+        561,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1944-08-08",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês (nascimento)",
+      "value": "08",
+      "bbox": [
+        622,
+        1300,
+        738,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1944-08-08",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano (nascimento)",
+      "value": "1944",
+      "bbox": [
+        799,
+        1300,
+        944,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.birth_date",
+        "value": "1944-08-08",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Belo Horizonte",
+      "bbox": [
+        1006,
+        1300,
+        2008,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.municipality",
+        "value": "Belo Horizonte",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "MG",
+      "bbox": [
+        2069,
+        1300,
+        2243,
+        1350
+      ],
+      "semantic": {
+        "key": "deceased.naturalidade.uf",
+        "value": "MG",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitores",
+      "label": "Nome do(a)s Genitor(es)",
+      "value": "Letícia Machado Cardoso; Marcelo Rocha Rodrigues",
+      "bbox": [
+        209,
+        1390,
+        2243,
+        1440
+      ],
+      "semantic": {
+        "key": "deceased.parents_names",
+        "value": "Letícia Machado Cardoso; Marcelo Rocha Rodrigues",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "medico_testemunhas",
+      "label": "Nome do médico ou das testemunhas",
+      "value": "Felipe Souza Pereira",
+      "bbox": [
+        209,
+        1571,
+        1506,
+        1621
+      ]
+    },
+    {
+      "field_id": "crm_uf",
+      "label": "Número do documento (CRM/UF)",
+      "value": "515095",
+      "bbox": [
+        1567,
+        1571,
+        2243,
+        1621
+      ],
+      "semantic": {
+        "key": "certifier.registration",
+        "value": "515095",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_sepultamento",
+      "label": "Local de sepultamento / Cremação",
+      "value": "Cemitério Municipal de Brasília",
+      "bbox": [
+        209,
+        1661,
+        1033,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.place",
+        "value": "Cemitério Municipal de Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_sepultamento",
+      "label": "Município (sepultamento)",
+      "value": "Brasília",
+      "bbox": [
+        1094,
+        1661,
+        2008,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.municipality",
+        "value": "Brasília",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_sepultamento",
+      "label": "UF (sepultamento)",
+      "value": "DF",
+      "bbox": [
+        2069,
+        1661,
+        2243,
+        1712
+      ],
+      "semantic": {
+        "key": "burial.uf",
+        "value": "DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro do óbito, por extenso",
+      "value": "10 de agosto de 2019",
+      "bbox": [
+        209,
+        1751,
+        1535,
+        1802
+      ],
+      "date": "2019-08-10",
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2019-08-10",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_registro",
+      "label": "Dia",
+      "value": "10",
+      "bbox": [
+        1597,
+        1772,
+        1713,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2019-08-10",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_registro",
+      "label": "Mês",
+      "value": "08",
+      "bbox": [
+        1774,
+        1772,
+        2008,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2019-08-10",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_registro",
+      "label": "Ano",
+      "value": "2019",
+      "bbox": [
+        2069,
+        1772,
+        2243,
+        1802
+      ],
+      "semantic": {
+        "key": "death_registration.date",
+        "value": "2019-08-10",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "nome_declarante",
+      "label": "Nome do Declarante",
+      "value": "Gustavo Gomes Carvalho",
+      "bbox": [
+        209,
+        1842,
+        851,
+        1943
+      ],
+      "semantic": {
+        "key": "death_registration.declarant_name",
+        "value": "Gustavo Gomes Carvalho",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "existencia_bens",
+      "label": "Existência de bens",
+      "value": "NÃO",
+      "bbox": [
+        902,
+        1842,
+        1224,
+        1943
+      ]
+    },
+    {
+      "field_id": "existencia_filhos",
+      "label": "Existência de filhos",
+      "value": "João Cardoso Rodrigues, 36 anos; Luana Nunes Rodrigues, 28 anos",
+      "bbox": [
+        1286,
+        1842,
+        2243,
+        1943
+      ],
+      "semantic": {
+        "key": "deceased.children_summary",
+        "value": "João Cardoso Rodrigues, 36 anos; Luana Nunes Rodrigues, 28 anos",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "",
+      "bbox": [
+        209,
+        2012,
+        2243,
+        2063
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2103,
+        2243,
+        2153
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "127783",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "127783",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Ana Correia Martins",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Ana Correia Martins",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Brasília - DF",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Brasília - DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "SBS Quadra 2, nº 284, Asa Sul, CEP 70040-902, Brasília - DF",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "SBS Quadra 2, nº 284, Asa Sul, CEP 70040-902, Brasília - DF",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Brasília - DF, dezessete de janeiro de dois mil e vinte",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Brasília - DF, dezessete de janeiro de dois mil e vinte",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Renata Ramos Pereira",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Renata Ramos Pereira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": false
+  },
+  "semantic_version": "2",
+  "semantic_seed": 4219030771606967186,
+  "semantic_context": "declaracao_obito",
+  "semantic_record": {
+    "burial.municipality": "Brasília",
+    "burial.place": "Cemitério Municipal de Brasília",
+    "burial.uf": "DF",
+    "certificate.clerk_name": "Renata Ramos Pereira",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "2020-01-17",
+    "certificate.issue_summary": "Brasília - DF, dezessete de janeiro de dois mil e vinte",
+    "certifier.name": "Ricardo Oliveira Carvalho",
+    "certifier.registration": "515095",
+    "certifier.role": "1",
+    "death.autopsy": "2",
+    "death.date": "2019-07-16",
+    "death.medical_assistance": "1",
+    "death.place.category": "1",
+    "death.place.establishment.name": "Hospital São Lucas",
+    "death.place.ibge": "5300108",
+    "death.place.municipality": "Brasília",
+    "death.place.uf": "DF",
+    "death.time": "15:43",
+    "death.type": "2",
+    "death_registration.date": "2019-08-10",
+    "death_registration.declarant_name": "Gustavo Gomes Carvalho",
+    "death_registration.matricula": "33551601552019400127071013508325",
+    "death_registration.number": "229585",
+    "death_registration.office.municipality": "Brasília",
+    "death_registration.office.name": "2º Ofício de Registro Civil das Pessoas Naturais",
+    "death_registration.office.uf": "DF",
+    "death_registration.place.summary": "Brasília - DF",
+    "deceased.age": 74,
+    "deceased.birth_date": "1944-08-08",
+    "deceased.children_summary": "João Cardoso Rodrigues, 36 anos; Luana Nunes Rodrigues, 28 anos",
+    "deceased.cpf": "67638619153",
+    "deceased.father_name": "Marcelo Rocha Rodrigues",
+    "deceased.marital_status": "CASADO(A)",
+    "deceased.mother_name": "Letícia Machado Cardoso",
+    "deceased.name": "Jéssica Mendes Rodrigues",
+    "deceased.naturalidade": "Belo Horizonte - MG",
+    "deceased.naturalidade.municipality": "Belo Horizonte",
+    "deceased.naturalidade.uf": "MG",
+    "deceased.occupation": "Engenheira",
+    "deceased.occupation_cbo": null,
+    "deceased.parents_names": "Letícia Machado Cardoso; Marcelo Rocha Rodrigues",
+    "deceased.residence.cep": "70040902",
+    "deceased.residence.ibge": "5300108",
+    "deceased.residence.municipality": "Brasília",
+    "deceased.residence.neighborhood": "Asa Sul",
+    "deceased.residence.number": "148",
+    "deceased.residence.street": "SBS Quadra 2",
+    "deceased.residence.uf": "DF",
+    "deceased.sex": "F",
+    "deceased.spouse_name": "Diego Freitas Ribeiro",
+    "office.address": "SBS Quadra 2, nº 284, Asa Sul, CEP 70040-902, Brasília - DF",
+    "office.city_uf": "Brasília - DF",
+    "office.cns": "127783",
+    "office.official_name": "Ana Correia Martins"
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 1310058351,
+    "index": 7,
+    "mapping_sha256": "644a98637f1cf7a86103e3bf729000e9c621f95df6d28b2b216781f504039f33",
+    "template_sha256": "7ef2ee05213e54452313facde4f8e05c0c7e9b59020f9eb3bbf7e208cec0ef69"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 1310058351
+}

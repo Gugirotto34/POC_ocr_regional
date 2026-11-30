@@ -1,0 +1,676 @@
+{
+  "document_id": "synthetic_0007",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Mariana Castro Gomes",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Mariana Castro Gomes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "710.545.297-87",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "71054529787",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "662917.01.55.1980.1.00003.009.0026908-65",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "66291701551980100003009002690865",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "16 de agosto de 1980",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "1980-08-16",
+      "semantic": {
+        "key": "birth.date",
+        "value": "1980-08-16",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "16",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1980-08-16",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "08",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1980-08-16",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "1980",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1980-08-16",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "11:03",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "11:03",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Salvador",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "Salvador",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "BA",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "BA",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Rua das Flores",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "Salvador",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "Salvador",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "BA",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "BA",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Bruna Mendes Castro",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Bruna Mendes Castro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Recife",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Recife",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "PE",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "PE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Clara Campos Mendes e Daniel Pereira Castro",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Clara Campos Mendes e Daniel Pereira Castro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "Diego Gomes",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.name",
+        "value": "Diego Gomes",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "CE",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "semantic": {
+        "key": "parent2.naturalidade.uf",
+        "value": "CE",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "15 de dezembro de 1980",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "1980-12-15",
+      "semantic": {
+        "key": "registration.date",
+        "value": "1980-12-15",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-72734055-7",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "72734055",
+        "check_digit": "7",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00727340557",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "783871",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "783871",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Gabriela Silva Pinto",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Gabriela Silva Pinto",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Salvador - BA",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Salvador - BA",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Avenida Sete de Setembro, nº 1480, Centro, CEP 40020-000, Salvador - BA",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Avenida Sete de Setembro, nº 1480, Centro, CEP 40020-000, Salvador - BA",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Salvador - BA, vinte e quatro de março de mil novecentos e oitenta e três",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Salvador - BA, vinte e quatro de março de mil novecentos e oitenta e três",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Daniel Souza Barbosa",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Daniel Souza Barbosa",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "OFICIAL DE REGISTRO CIVIL",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "OFICIAL DE REGISTRO CIVIL",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": -8.6449,
+    "contrast": 1.1021,
+    "tint_bgr": [
+      0.9679,
+      0.9979,
+      1.0213
+    ],
+    "gradient_strength": 0.1901,
+    "shadow_strength": 0.1777,
+    "noise_sigma": 2.565,
+    "blur_sigma": 0.4074,
+    "jpeg_quality": 74,
+    "rotation_degrees": 0.4441
+  },
+  "semantic_version": "2",
+  "semantic_seed": 17326837483089342696,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Ignorado",
+    "birth.date": "1980-08-16",
+    "birth.delivery_type": "Cesáreo",
+    "birth.establishment.cnes": "5871674",
+    "birth.establishment.name": "Hospital Regional",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "40020000",
+    "birth.place.ibge": "2927408",
+    "birth.place.municipality": "Salvador",
+    "birth.place.neighborhood": "Centro",
+    "birth.place.number": "1904",
+    "birth.place.street": "Avenida Sete de Setembro",
+    "birth.place.summary": "Hospital Regional, Salvador - BA",
+    "birth.place.uf": "BA",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "11:03",
+    "birth.twins": false,
+    "certificate.clerk_name": "Daniel Souza Barbosa",
+    "certificate.clerk_role": "OFICIAL DE REGISTRO CIVIL",
+    "certificate.issue_date": "1983-03-24",
+    "certificate.issue_summary": "Salvador - BA, vinte e quatro de março de mil novecentos e oitenta e três",
+    "father.age": 28,
+    "father.birth_date": "1951-11-11",
+    "father.name": "Diego Gomes",
+    "filling.date": "1980-10-07",
+    "filling.responsible.document_number": "442961",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "Valentina Martins Rocha",
+    "filling.responsible.role": "Médico",
+    "mother.age": 20,
+    "mother.birth_date": "1960-04-01",
+    "mother.cns": "735920400426357",
+    "mother.cpf": "96371840584",
+    "mother.marital_status": "União estável",
+    "mother.name": "Bruna Mendes Castro",
+    "mother.naturalidade": "Salvador",
+    "mother.obstetric.cesareans": 0,
+    "mother.obstetric.fetal_losses": 0,
+    "mother.obstetric.live_births": 0,
+    "mother.obstetric.previous_pregnancies": 0,
+    "mother.obstetric.vaginal_births": 0,
+    "mother.occupation": "Advogada",
+    "mother.occupation_cbo": null,
+    "mother.race": "Parda",
+    "mother.residence.cep": "40020000",
+    "mother.residence.complement": "Sala 4",
+    "mother.residence.ibge": "2927408",
+    "mother.residence.municipality": "Salvador",
+    "mother.residence.neighborhood": "Centro",
+    "mother.residence.number": "2549",
+    "mother.residence.street": "Avenida Sete de Setembro",
+    "mother.residence.uf": "BA",
+    "mother.schooling": "Superior completo",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 9,
+    "newborn.apgar_5min": 9,
+    "newborn.cpf": "71054529787",
+    "newborn.head_circumference_cm": 32,
+    "newborn.length_tenths_cm": 492,
+    "newborn.name": "Mariana Castro Gomes",
+    "newborn.naturalidade": "Salvador",
+    "newborn.naturalidade.uf": "BA",
+    "newborn.race": "Parda",
+    "newborn.sex": "F",
+    "newborn.weight_g": 3112,
+    "office.address": "Avenida Sete de Setembro, nº 1480, Centro, CEP 40020-000, Salvador - BA",
+    "office.city_uf": "Salvador - BA",
+    "office.cns": "783871",
+    "office.official_name": "Gabriela Silva Pinto",
+    "parent1.grandparents_names": "Clara Campos Mendes e Daniel Pereira Castro",
+    "parent1.name": "Bruna Mendes Castro",
+    "parent1.naturalidade.municipality": "Recife",
+    "parent1.naturalidade.uf": "PE",
+    "parent2.grandparents_names": "Vitória Silva Gomes e Rafael Fernandes Gomes",
+    "parent2.name": "Diego Gomes",
+    "parent2.naturalidade.municipality": "Fortaleza",
+    "parent2.naturalidade.uf": "CE",
+    "pregnancy.dum_known": true,
+    "pregnancy.estimation_method": null,
+    "pregnancy.last_menstrual_period": "1979-11-11",
+    "pregnancy.prenatal_start_month": 1,
+    "pregnancy.prenatal_visits": 11,
+    "pregnancy.reported_weeks": null,
+    "pregnancy.weeks": 39,
+    "registration.date": "1980-12-15",
+    "registration.dnv_number": "00727340557",
+    "registration.matricula": "66291701551980100003009002690865",
+    "registration.number": "26908",
+    "registration.office.municipality": "Salvador",
+    "registration.office.name": "Cartório do 2º Subdistrito",
+    "registration.office.uf": "BA",
+    "registration.place.summary": "Salvador - BA",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 7,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}

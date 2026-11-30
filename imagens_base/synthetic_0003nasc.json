@@ -1,0 +1,670 @@
+{
+  "document_id": "synthetic_0003",
+  "template_id": "certidao_nascimento_cnj",
+  "source_template": "certidao_nascimento_cnj",
+  "fields": [
+    {
+      "field_id": "nome",
+      "label": "Nome",
+      "value": "Fernanda Correia Ferreira",
+      "bbox": [
+        795,
+        632,
+        1658,
+        672
+      ],
+      "semantic": {
+        "key": "newborn.name",
+        "value": "Fernanda Correia Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cpf",
+      "label": "Número do CPF",
+      "value": "295.720.859-80",
+      "bbox": [
+        209,
+        720,
+        2243,
+        780
+      ],
+      "semantic": {
+        "key": "newborn.cpf",
+        "value": "29572085980",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "matricula",
+      "label": "Matrícula",
+      "value": "187618.01.55.1992.1.00386.056.0182434-87",
+      "bbox": [
+        730,
+        836,
+        1715,
+        885
+      ],
+      "semantic": {
+        "key": "registration.matricula",
+        "value": "18761801551992100386056018243487",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_nascimento_extenso",
+      "label": "Data de nascimento (por extenso)",
+      "value": "21 de fevereiro de 1992",
+      "bbox": [
+        209,
+        938,
+        1683,
+        988
+      ],
+      "date": "1992-02-21",
+      "semantic": {
+        "key": "birth.date",
+        "value": "1992-02-21",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "dia_nascimento",
+      "label": "Dia",
+      "value": "21",
+      "bbox": [
+        1744,
+        938,
+        1860,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1992-02-21",
+        "source": "explicit",
+        "part": "day"
+      }
+    },
+    {
+      "field_id": "mes_nascimento",
+      "label": "Mês",
+      "value": "02",
+      "bbox": [
+        1922,
+        938,
+        2037,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1992-02-21",
+        "source": "explicit",
+        "part": "month"
+      }
+    },
+    {
+      "field_id": "ano_nascimento",
+      "label": "Ano",
+      "value": "1992",
+      "bbox": [
+        2099,
+        938,
+        2243,
+        988
+      ],
+      "semantic": {
+        "key": "birth.date",
+        "value": "1992-02-21",
+        "source": "explicit",
+        "part": "year"
+      }
+    },
+    {
+      "field_id": "horario_nascimento",
+      "label": "Horário de nascimento",
+      "value": "12:59",
+      "bbox": [
+        209,
+        1028,
+        797,
+        1079
+      ],
+      "semantic": {
+        "key": "birth.time",
+        "value": "12:59",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "municipio_naturalidade",
+      "label": "Município da naturalidade",
+      "value": "Goiânia",
+      "bbox": [
+        859,
+        1028,
+        2008,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_naturalidade",
+      "label": "UF (naturalidade)",
+      "value": "GO",
+      "bbox": [
+        2069,
+        1028,
+        2243,
+        1079
+      ],
+      "semantic": {
+        "key": "newborn.naturalidade.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "local_nascimento",
+      "label": "Local de nascimento",
+      "value": "Não informado",
+      "bbox": [
+        209,
+        1119,
+        944,
+        1169
+      ]
+    },
+    {
+      "field_id": "municipio_nascimento",
+      "label": "Município de nascimento",
+      "value": "Goiânia",
+      "bbox": [
+        1006,
+        1119,
+        1742,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.municipality",
+        "value": "Goiânia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "uf_nascimento",
+      "label": "UF (nascimento)",
+      "value": "GO",
+      "bbox": [
+        1796,
+        1119,
+        1890,
+        1169
+      ],
+      "semantic": {
+        "key": "birth.place.uf",
+        "value": "GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "sexo",
+      "label": "Sexo",
+      "value": "FEMININO",
+      "bbox": [
+        1951,
+        1119,
+        2243,
+        1169
+      ],
+      "semantic": {
+        "key": "newborn.sex",
+        "value": "F",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_nome",
+      "label": "Nome do(a) Genitor(a)",
+      "value": "Helena Vieira Correia",
+      "bbox": [
+        209,
+        1244,
+        1122,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.name",
+        "value": "Helena Vieira Correia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_municipio",
+      "label": "Município de nascimento do(a) genitor(a)",
+      "value": "Rio de Janeiro",
+      "bbox": [
+        1183,
+        1244,
+        1708,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.municipality",
+        "value": "Rio de Janeiro",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor1_uf",
+      "label": "UF do(a) genitor(a)",
+      "value": "RJ",
+      "bbox": [
+        1759,
+        1244,
+        2243,
+        1295
+      ],
+      "semantic": {
+        "key": "parent1.naturalidade.uf",
+        "value": "RJ",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "avos1",
+      "label": "Avô(ó)(s) respectivo(s)",
+      "value": "Rodrigo Nunes Vieira e Rodrigo Nascimento Correia",
+      "bbox": [
+        209,
+        1335,
+        2243,
+        1385
+      ],
+      "semantic": {
+        "key": "parent1.grandparents_names",
+        "value": "Rodrigo Nunes Vieira e Rodrigo Nascimento Correia",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "genitor2_nome",
+      "label": "Nome do(a) segundo(a) Genitor(a)",
+      "value": "",
+      "bbox": [
+        209,
+        1449,
+        1122,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "genitor2_municipio",
+      "label": "Município de nascimento do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1183,
+        1449,
+        1708,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "genitor2_uf",
+      "label": "UF do(a) segundo(a) genitor(a)",
+      "value": "",
+      "bbox": [
+        1759,
+        1449,
+        2243,
+        1499
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "avos2",
+      "label": "Avô(ó)(s) respectivo(s) (segundo genitor)",
+      "value": "Daniela Barbosa Vieira e Ricardo Correia Ferreira",
+      "bbox": [
+        209,
+        1563,
+        2243,
+        1613
+      ],
+      "semantic": {
+        "key": "parent2.grandparents_names",
+        "value": "Daniela Barbosa Vieira e Ricardo Correia Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "gemeo",
+      "label": "Gêmeo",
+      "value": "",
+      "bbox": [
+        209,
+        1688,
+        2243,
+        1790
+      ],
+      "blank": true
+    },
+    {
+      "field_id": "data_registro_extenso",
+      "label": "Data de registro (por extenso)",
+      "value": "02 de março de 1992",
+      "bbox": [
+        209,
+        1830,
+        1298,
+        1880
+      ],
+      "date": "1992-03-02",
+      "semantic": {
+        "key": "registration.date",
+        "value": "1992-03-02",
+        "source": "explicit",
+        "format": "DD de mês de AAAA"
+      }
+    },
+    {
+      "field_id": "numero_dnv",
+      "label": "Número da DNV",
+      "value": "00-17780521-1",
+      "bbox": [
+        1351,
+        1830,
+        2243,
+        1880
+      ],
+      "identifier": {
+        "kind": "dnv",
+        "prefix": "00",
+        "sequence": "17780521",
+        "check_digit": "1",
+        "official": false,
+        "synthetic": true,
+        "check_digit_rule": "não calculado: o manual oficial do SINASC não publica o algoritmo"
+      },
+      "semantic": {
+        "key": "registration.dnv_number",
+        "value": "00177805211",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "averbacoes",
+      "label": "Anotações/Averbações",
+      "value": "Hospital Municipal",
+      "bbox": [
+        209,
+        1920,
+        2243,
+        1971
+      ]
+    },
+    {
+      "field_id": "anotacoes_voluntarias",
+      "label": "Anotações voluntárias de cadastro",
+      "value": "Curitiba",
+      "bbox": [
+        209,
+        2010,
+        2243,
+        2061
+      ]
+    },
+    {
+      "field_id": "cns_oficio",
+      "label": "CNS",
+      "value": "477723",
+      "bbox": [
+        209,
+        2205,
+        700,
+        2257
+      ],
+      "semantic": {
+        "key": "office.cns",
+        "value": "477723",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_nome",
+      "label": "Nome do Oficial",
+      "value": "Pedro Cardoso Ferreira",
+      "bbox": [
+        209,
+        2310,
+        1090,
+        2362
+      ],
+      "semantic": {
+        "key": "office.official_name",
+        "value": "Pedro Cardoso Ferreira",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_cidade_uf",
+      "label": "Cidade – UF",
+      "value": "Goiânia - GO",
+      "bbox": [
+        209,
+        2415,
+        700,
+        2467
+      ],
+      "semantic": {
+        "key": "office.city_uf",
+        "value": "Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "oficial_endereco",
+      "label": "Endereço",
+      "value": "Avenida Goiás, nº 2827, Setor Central, CEP 74003-010, Goiânia - GO",
+      "bbox": [
+        209,
+        2520,
+        1090,
+        2572
+      ],
+      "semantic": {
+        "key": "office.address",
+        "value": "Avenida Goiás, nº 2827, Setor Central, CEP 74003-010, Goiânia - GO",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "data_emissao",
+      "label": "Local e data de emissão",
+      "value": "Goiânia - GO, nove de janeiro de mil novecentos e noventa e sete",
+      "bbox": [
+        1130,
+        2310,
+        2243,
+        2362
+      ],
+      "semantic": {
+        "key": "certificate.issue_summary",
+        "value": "Goiânia - GO, nove de janeiro de mil novecentos e noventa e sete",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "nome_oficial_escrevente",
+      "label": "Nome do Oficial/Escrevente",
+      "value": "Paulo Santos Dias",
+      "bbox": [
+        1130,
+        2415,
+        2243,
+        2467
+      ],
+      "semantic": {
+        "key": "certificate.clerk_name",
+        "value": "Paulo Santos Dias",
+        "source": "explicit"
+      }
+    },
+    {
+      "field_id": "cargo",
+      "label": "Cargo",
+      "value": "ESCREVENTE AUTORIZADO",
+      "bbox": [
+        1130,
+        2520,
+        1700,
+        2572
+      ],
+      "semantic": {
+        "key": "certificate.clerk_role",
+        "value": "ESCREVENTE AUTORIZADO",
+        "source": "explicit"
+      }
+    }
+  ],
+  "handwriting": {
+    "model": "font"
+  },
+  "style_preset_uid": null,
+  "visual_filters": {
+    "enabled": true,
+    "preset": "strong",
+    "brightness": 0.1145,
+    "contrast": 0.8521,
+    "tint_bgr": [
+      0.9827,
+      1.009,
+      1.0237
+    ],
+    "gradient_strength": 0.1756,
+    "shadow_strength": 0.1149,
+    "noise_sigma": 3.2659,
+    "blur_sigma": 0.2367,
+    "jpeg_quality": 85,
+    "rotation_degrees": -0.3657
+  },
+  "semantic_version": "2",
+  "semantic_seed": 14199077038388468107,
+  "semantic_context": "certidao_nascimento",
+  "semantic_record": {
+    "birth.attendant_role": "Médico",
+    "birth.cesarean_before_labor": "Ignorado",
+    "birth.date": "1992-02-21",
+    "birth.delivery_type": "Cesáreo",
+    "birth.establishment.cnes": "4820161",
+    "birth.establishment.name": "Hospital e Maternidade São José",
+    "birth.labor_induced": "Não",
+    "birth.occurrence_type": "Hospital",
+    "birth.place.cep": "74003010",
+    "birth.place.ibge": "5208707",
+    "birth.place.municipality": "Goiânia",
+    "birth.place.neighborhood": "Setor Central",
+    "birth.place.number": "2801",
+    "birth.place.street": "Avenida Goiás",
+    "birth.place.summary": "Hospital e Maternidade São José, Goiânia - GO",
+    "birth.place.uf": "GO",
+    "birth.pregnancy_type": "Única",
+    "birth.presentation": "Cefálica",
+    "birth.time": "12:59",
+    "birth.twins": false,
+    "certificate.clerk_name": "Paulo Santos Dias",
+    "certificate.clerk_role": "ESCREVENTE AUTORIZADO",
+    "certificate.issue_date": "1997-01-09",
+    "certificate.issue_summary": "Goiânia - GO, nove de janeiro de mil novecentos e noventa e sete",
+    "father.age": 37,
+    "father.birth_date": "1954-08-17",
+    "father.name": "Ricardo Ribeiro Ferreira",
+    "filling.date": "1992-02-21",
+    "filling.responsible.document_number": "991032",
+    "filling.responsible.document_type": "CRM",
+    "filling.responsible.issuer": "CRM",
+    "filling.responsible.name": "Isabela Barbosa Teixeira",
+    "filling.responsible.role": "Médico",
+    "mother.age": 29,
+    "mother.birth_date": "1962-05-24",
+    "mother.cns": "824458317991452",
+    "mother.cpf": "24703394480",
+    "mother.marital_status": "Solteira(o)",
+    "mother.name": "Helena Vieira Correia",
+    "mother.naturalidade": "Curitiba",
+    "mother.obstetric.cesareans": 2,
+    "mother.obstetric.fetal_losses": 1,
+    "mother.obstetric.live_births": 2,
+    "mother.obstetric.previous_pregnancies": 3,
+    "mother.obstetric.vaginal_births": 0,
+    "mother.occupation": "Técnico em informática",
+    "mother.occupation_cbo": null,
+    "mother.race": "Preta",
+    "mother.residence.cep": "74003010",
+    "mother.residence.complement": "Casa 2",
+    "mother.residence.ibge": "5208707",
+    "mother.residence.municipality": "Goiânia",
+    "mother.residence.neighborhood": "Setor Central",
+    "mother.residence.number": "224",
+    "mother.residence.street": "Avenida Goiás",
+    "mother.residence.uf": "GO",
+    "mother.schooling": "Superior incompleto",
+    "newborn.anomaly_description": null,
+    "newborn.anomaly_status": "Ignorado",
+    "newborn.apgar_1min": 10,
+    "newborn.apgar_5min": 10,
+    "newborn.cpf": "29572085980",
+    "newborn.head_circumference_cm": 34,
+    "newborn.length_tenths_cm": 471,
+    "newborn.name": "Fernanda Correia Ferreira",
+    "newborn.naturalidade": "Goiânia",
+    "newborn.naturalidade.uf": "GO",
+    "newborn.race": "Parda",
+    "newborn.sex": "F",
+    "newborn.weight_g": 2915,
+    "office.address": "Avenida Goiás, nº 2827, Setor Central, CEP 74003-010, Goiânia - GO",
+    "office.city_uf": "Goiânia - GO",
+    "office.cns": "477723",
+    "office.official_name": "Pedro Cardoso Ferreira",
+    "parent1.grandparents_names": "Rodrigo Nunes Vieira e Rodrigo Nascimento Correia",
+    "parent1.name": "Helena Vieira Correia",
+    "parent1.naturalidade.municipality": "Rio de Janeiro",
+    "parent1.naturalidade.uf": "RJ",
+    "parent2.grandparents_names": "Daniela Barbosa Vieira e Ricardo Correia Ferreira",
+    "parent2.name": "Ricardo Ribeiro Ferreira",
+    "parent2.naturalidade.municipality": "Curitiba",
+    "parent2.naturalidade.uf": "PR",
+    "pregnancy.dum_known": true,
+    "pregnancy.estimation_method": null,
+    "pregnancy.last_menstrual_period": "1991-05-29",
+    "pregnancy.prenatal_start_month": 4,
+    "pregnancy.prenatal_visits": 9,
+    "pregnancy.reported_weeks": null,
+    "pregnancy.weeks": 38,
+    "registration.date": "1992-03-02",
+    "registration.dnv_number": "00177805211",
+    "registration.matricula": "18761801551992100386056018243487",
+    "registration.number": "182434",
+    "registration.office.municipality": "Goiânia",
+    "registration.office.name": "Registro Civil das Pessoas Naturais da Sede",
+    "registration.office.uf": "GO",
+    "registration.place.summary": "Goiânia - GO",
+    "twin.name_matricula": null
+  },
+  "generation": {
+    "manifest": "dataset.json",
+    "seed": 3114995479,
+    "index": 3,
+    "mapping_sha256": "c7ac378758bc08d0936bec224b75eea68ce5434eebd143d63b7088b46f67c3dd",
+    "template_sha256": "1a9a4936dc24356394fbe28fd60165685594b71ae091c887e5bba9fc55f26509"
+  },
+  "synthetic": true,
+  "notice": "DOCUMENTO SINTÉTICO — SEM VALIDADE LEGAL",
+  "generation_seed": 3114995479
+}
